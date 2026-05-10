@@ -1,0 +1,1954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethics Study Guide — Units 5, 6 & 7 | USeP</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c0f1a;--surface:#111624;--surface2:#1a2035;--surface3:#212840;
+  --border:#2a3354;--gold:#c8a951;--gold2:#e8c874;--teal:#3ec9c0;
+  --purple:#8b6fd4;--rose:#e05c7a;--blue:#4a9eff;--green:#3ecf8e;
+  --text:#e6ecf5;--muted:#7a88a8;--correct:#3ecf8e;--wrong:#e05c5c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Crimson Text',serif;font-size:17px;line-height:1.7;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 15% 0%,rgba(139,111,212,.1) 0%,transparent 55%),radial-gradient(ellipse at 85% 100%,rgba(62,201,192,.07) 0%,transparent 55%);pointer-events:none;z-index:0}
+
+/* HEADER */
+header{text-align:center;padding:44px 20px 28px;border-bottom:1px solid var(--border);background:linear-gradient(180deg,rgba(200,169,81,.06) 0%,transparent 100%);position:relative;z-index:1}
+header h1{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4.5vw,3.2rem);font-weight:900;background:linear-gradient(135deg,var(--gold) 0%,var(--gold2) 55%,var(--teal) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:6px}
+header p{color:var(--muted);font-style:italic;font-size:1.05rem}
+.hbadges{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.hbadge{background:var(--surface2);border:1px solid var(--border);padding:3px 13px;border-radius:20px;font-size:.78rem;color:var(--muted);font-family:'JetBrains Mono',monospace}
+.hbadge.hl{border-color:var(--gold);color:var(--gold)}
+
+/* TAB NAV */
+.tabnav{display:flex;overflow-x:auto;gap:3px;padding:14px 16px;background:var(--surface);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+.tabnav::-webkit-scrollbar{height:3px}
+.tabnav::-webkit-scrollbar-thumb{background:var(--border);border-radius:2px}
+.tabbtn{flex-shrink:0;background:none;border:1px solid var(--border);color:var(--muted);padding:7px 14px;border-radius:7px;cursor:pointer;font-family:'Crimson Text',serif;font-size:.88rem;transition:all .2s;white-space:nowrap}
+.tabbtn:hover{border-color:var(--purple);color:var(--text)}
+.tabbtn.active{background:linear-gradient(135deg,rgba(139,111,212,.28),rgba(62,201,192,.18));border-color:var(--purple);color:var(--gold2);font-weight:600}
+.tabbtn.star{border-color:var(--gold);color:var(--gold)}
+.tabbtn.star.active{background:linear-gradient(135deg,rgba(200,169,81,.28),rgba(232,200,116,.12))}
+
+/* TAB PANELS */
+.tabpanel{display:none;padding:28px 18px;animation:fadeIn .3s ease;position:relative;z-index:1}
+.tabpanel.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.container{max-width:1180px;margin:0 auto}
+
+/* HEADINGS */
+h2{font-family:'Playfair Display',serif;font-size:1.85rem;color:var(--gold2);margin-bottom:18px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+h3{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--teal);margin:22px 0 10px}
+h4{color:var(--gold);font-size:1.05rem;margin:14px 0 6px;font-family:'Playfair Display',serif}
+
+/* CARDS */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:11px;padding:18px 20px;margin-bottom:14px;transition:border-color .2s}
+.card:hover{border-color:var(--purple)}
+.card.gold{border-color:var(--gold);background:linear-gradient(135deg,rgba(200,169,81,.06),var(--surface))}
+.card.teal{border-color:var(--teal);background:linear-gradient(135deg,rgba(62,201,192,.06),var(--surface))}
+.card.rose{border-color:var(--rose);background:linear-gradient(135deg,rgba(224,92,122,.06),var(--surface))}
+.card.blue{border-color:var(--blue);background:linear-gradient(135deg,rgba(74,158,255,.06),var(--surface))}
+.card.green{border-color:var(--green);background:linear-gradient(135deg,rgba(62,207,142,.06),var(--surface))}
+
+/* GRID */
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+
+/* LIST */
+ul.sl{list-style:none;padding:0}
+ul.sl li{padding:5px 0 5px 20px;position:relative;border-bottom:1px solid rgba(42,51,84,.5)}
+ul.sl li:last-child{border-bottom:none}
+ul.sl li::before{content:'◆';position:absolute;left:0;color:var(--gold);font-size:.55rem;top:10px}
+ul.sl.tl li::before{color:var(--teal)}
+ul.sl.rl li::before{color:var(--rose)}
+ul.sl.bl li::before{color:var(--blue)}
+ul.sl.gl li::before{color:var(--green)}
+
+/* CHIPS */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{background:var(--surface2);border:1px solid var(--border);padding:3px 11px;border-radius:20px;font-size:.78rem;color:var(--muted)}
+.chip.g{border-color:var(--gold);color:var(--gold)}
+.chip.t{border-color:var(--teal);color:var(--teal)}
+.chip.p{border-color:var(--purple);color:var(--purple)}
+.chip.r{border-color:var(--rose);color:var(--rose)}
+.chip.b{border-color:var(--blue);color:var(--blue)}
+
+/* INFO BOX */
+.ib{background:var(--surface2);border-left:3px solid var(--gold);padding:12px 16px;border-radius:0 8px 8px 0;margin:12px 0;font-size:.93rem}
+.ib.t{border-left-color:var(--teal)}
+.ib.p{border-left-color:var(--purple)}
+.ib.r{border-left-color:var(--rose)}
+.ib.b{border-left-color:var(--blue)}
+.ib.g{border-left-color:var(--green)}
+
+/* CALLOUT */
+.callout{background:linear-gradient(135deg,rgba(200,169,81,.1),rgba(232,200,116,.05));border:1px solid var(--gold);border-radius:11px;padding:16px 20px;margin:16px 0}
+.callout .ct{color:var(--gold2);font-family:'Playfair Display',serif;font-size:1.05rem;margin-bottom:6px}
+
+/* TABLE */
+.ct2{width:100%;border-collapse:collapse;margin:14px 0}
+.ct2 th{background:var(--surface3);color:var(--gold);padding:9px 13px;text-align:left;font-family:'Playfair Display',serif;font-size:.9rem;border-bottom:2px solid var(--border)}
+.ct2 td{padding:9px 13px;border-bottom:1px solid var(--border);font-size:.9rem}
+.ct2 tr:hover td{background:rgba(139,111,212,.06)}
+
+/* ACCORDION */
+.acc{margin-bottom:6px}
+.acc-h{background:var(--surface2);border:1px solid var(--border);border-radius:7px;padding:12px 16px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:all .2s}
+.acc-h:hover{border-color:var(--purple)}
+.acc-h.open{border-color:var(--teal);border-radius:7px 7px 0 0}
+.acc-h .arr{transition:transform .3s;color:var(--muted);font-size:.75rem}
+.acc-h.open .arr{transform:rotate(180deg)}
+.acc-b{background:var(--surface);border:1px solid var(--teal);border-top:none;border-radius:0 0 7px 7px;padding:16px;display:none}
+.acc-b.open{display:block}
+
+/* FLOWCHART */
+.fcont{display:flex;flex-direction:column;align-items:center;gap:0;padding:16px 0}
+.fnode{border-radius:8px;padding:11px 22px;font-family:'JetBrains Mono',monospace;font-size:.82rem;font-weight:600;text-align:center;min-width:200px;max-width:320px}
+.fnode.terminal{background:linear-gradient(135deg,#0d2a0d,#0d1a0d);border:2px solid var(--green);color:var(--green);border-radius:40px}
+.fnode.process{background:linear-gradient(135deg,#0d1a30,#0d1220);border:2px solid var(--blue);color:var(--blue)}
+.fnode.decision{background:linear-gradient(135deg,#1e120a,#120a05);border:2px solid var(--gold);color:var(--gold);clip-path:polygon(50% 0%,100% 50%,50% 100%,0% 50%);padding:24px 36px;min-width:240px}
+.fnode.io{background:linear-gradient(135deg,#12102a,#0a0820);border:2px solid var(--purple);color:var(--purple);clip-path:polygon(7% 0%,100% 0%,93% 100%,0% 100%)}
+.fnode.concept{background:linear-gradient(135deg,#0d2220,#081512);border:2px solid var(--teal);color:var(--teal)}
+.farr{display:flex;flex-direction:column;align-items:center;gap:0;color:var(--muted);font-size:.72rem}
+.farr .line{width:2px;height:20px;background:linear-gradient(var(--border),var(--muted))}
+.farr .tip{font-size:.9rem;color:var(--muted);margin-top:-3px}
+.farr .lbl{font-size:.68rem;color:var(--muted);font-family:'JetBrains Mono',monospace;margin-top:2px}
+.fbranch{display:grid;grid-template-columns:1fr 1fr;gap:32px;width:100%;max-width:580px;align-items:start}
+
+/* BTN */
+.btn{padding:9px 20px;border:none;border-radius:9px;cursor:pointer;font-family:'Crimson Text',serif;font-size:.95rem;font-weight:600;transition:all .2s}
+.btn-p{background:linear-gradient(135deg,var(--purple),var(--teal));color:white}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 4px 18px rgba(139,111,212,.35)}
+.btn-g{background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--bg)}
+.btn-g:hover{transform:translateY(-2px);box-shadow:0 4px 18px rgba(200,169,81,.35)}
+.btn-o{background:none;border:1px solid var(--border);color:var(--text)}
+.btn-o:hover{border-color:var(--purple);background:rgba(139,111,212,.1)}
+.btn-r{background:linear-gradient(135deg,var(--rose),#b03050);color:white}
+.btn-t{background:linear-gradient(135deg,var(--teal),#2a9d95);color:var(--bg)}
+
+/* FLASHCARDS */
+.fc-wrap{max-width:680px;margin:0 auto}
+.fc-stats{display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.fc-stat{background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:10px 18px;text-align:center;flex:1;min-width:90px}
+.fc-stat .n{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--gold2)}
+.fc-stat .l{font-size:.75rem;color:var(--muted)}
+.fc-prog{background:var(--surface2);border-radius:20px;height:5px;margin-bottom:6px;overflow:hidden}
+.fc-pb{height:100%;background:linear-gradient(90deg,var(--purple),var(--teal));border-radius:20px;transition:width .3s}
+.fc-ctr{text-align:center;font-size:.82rem;color:var(--muted);margin-bottom:14px}
+.fc-hint{text-align:center;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+.fc-card{background:var(--surface);border:2px solid var(--border);border-radius:14px;min-height:210px;cursor:pointer;perspective:1000px}
+.fc-inner{position:relative;width:100%;min-height:210px;transform-style:preserve-3d;transition:transform .5s}
+.fc-card.flipped .fc-inner{transform:rotateY(180deg)}
+.fc-front,.fc-back{position:absolute;width:100%;min-height:210px;backface-visibility:hidden;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
+.fc-front{background:linear-gradient(135deg,var(--surface2),var(--surface3))}
+.fc-back{background:linear-gradient(135deg,rgba(139,111,212,.18),rgba(62,201,192,.12));transform:rotateY(180deg)}
+.fc-front .fcat{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--purple);margin-bottom:10px}
+.fc-front .fterm{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold2);font-weight:700}
+.fc-back .fdef{color:var(--text);font-size:.95rem;line-height:1.6}
+.fc-back .fex{margin-top:10px;font-size:.83rem;color:var(--teal);font-style:italic}
+.fc-filter{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.fc-filter .chip{cursor:pointer;transition:all .2s}
+.fc-filter .chip:hover,.fc-filter .chip.active{background:var(--surface3);transform:scale(1.04)}
+.fc-ctrl{display:flex;gap:10px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+
+/* QUIZ */
+.quiz-wrap{max-width:780px;margin:0 auto}
+.quiz-hdr{display:flex;gap:12px;align-items:center;margin-bottom:20px;flex-wrap:wrap}
+.qsbox{background:var(--surface);border:2px solid var(--gold);border-radius:11px;padding:10px 18px;text-align:center;min-width:110px}
+.qsbox .sn{font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--gold2)}
+.qsbox .sl2{font-size:.74rem;color:var(--muted)}
+.qprog-w{flex:1;min-width:180px}
+.qprog{background:var(--surface2);border-radius:20px;height:7px;overflow:hidden;margin-bottom:5px}
+.qpb{height:100%;background:linear-gradient(90deg,var(--gold),var(--teal));border-radius:20px;transition:width .4s}
+.qnum{font-size:.82rem;color:var(--muted)}
+.qq-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px;margin-bottom:18px}
+.qq-cat{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--purple);margin-bottom:8px}
+.qq-q{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--text);margin-bottom:18px;line-height:1.5}
+.qq-opts{display:grid;gap:8px}
+.qq-opt{background:var(--surface2);border:1px solid var(--border);border-radius:9px;padding:11px 16px;cursor:pointer;transition:all .2s;text-align:left;color:var(--text);font-family:'Crimson Text',serif;font-size:.96rem;width:100%}
+.qq-opt:hover:not(:disabled){border-color:var(--purple);background:rgba(139,111,212,.13)}
+.qq-opt.correct{border-color:var(--correct);background:rgba(62,207,142,.13);color:var(--correct)}
+.qq-opt.wrong{border-color:var(--wrong);background:rgba(224,92,92,.12);color:var(--wrong)}
+.qq-opt:disabled{cursor:default}
+.qq-fb{background:var(--surface2);border-radius:8px;padding:12px;margin-top:10px;font-size:.88rem;display:none}
+.qq-fb.show{display:block}
+.qq-fb.cfb{border-left:3px solid var(--correct);color:var(--correct)}
+.qq-fb.wfb{border-left:3px solid var(--wrong);color:var(--muted)}
+.qnxt{width:100%;margin-top:10px;display:none}
+.qnxt.show{display:block}
+.qstart{text-align:center;padding:36px}
+.qstart h3{font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--gold2);margin-bottom:14px}
+.qres{text-align:center;padding:28px}
+.qres .fs{font-family:'Playfair Display',serif;font-size:3.8rem;color:var(--gold2);margin:16px 0}
+.qsbd{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:18px 0}
+.qsbi{background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:10px;text-align:center}
+.qsbi .cs{font-family:'JetBrains Mono',monospace;font-size:1.2rem;color:var(--teal)}
+.qsbi .cn{font-size:.72rem;color:var(--muted);margin-top:3px}
+
+/* GAME */
+.game-wrap{max-width:820px;margin:0 auto}
+.gsbar{display:flex;gap:12px;justify-content:center;align-items:center;margin-bottom:18px;flex-wrap:wrap}
+.gstat{background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:9px 18px;text-align:center}
+.gstat .gn{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gold2)}
+.gstat .gl{font-size:.74rem;color:var(--muted)}
+.timer-bar{background:var(--surface2);border-radius:4px;height:5px;overflow:hidden;margin-bottom:16px}
+.timer-fill{height:100%;background:linear-gradient(90deg,var(--correct),var(--teal));border-radius:4px;transition:width .1s linear}
+.timer-fill.warn{background:linear-gradient(90deg,var(--gold),#d06010)}
+.timer-fill.danger{background:linear-gradient(90deg,var(--wrong),#a01010)}
+.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.match-col{display:flex;flex-direction:column;gap:8px}
+.match-item{background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;cursor:pointer;transition:all .2s;font-size:.92rem;text-align:center}
+.match-item:hover{border-color:var(--purple);background:rgba(139,111,212,.12)}
+.match-item.selected{border-color:var(--gold);background:rgba(200,169,81,.15);color:var(--gold)}
+.match-item.correct{border-color:var(--correct);background:rgba(62,207,142,.15);color:var(--correct)}
+.match-item.wrong{border-color:var(--wrong);background:rgba(224,92,92,.12);color:var(--wrong)}
+.match-item.disabled{cursor:default;opacity:.55}
+
+/* NOTIF */
+.notif{position:fixed;bottom:22px;right:22px;padding:11px 18px;border-radius:9px;font-weight:600;z-index:2000;opacity:0;transform:translateY(8px);transition:all .3s;pointer-events:none;font-family:'Crimson Text',serif;font-size:1rem}
+.notif.cn{background:var(--correct);color:var(--bg)}
+.notif.wn{background:var(--wrong);color:white}
+.notif.show{opacity:1;transform:translateY(0)}
+
+@media(max-width:580px){
+  header h1{font-size:1.6rem}
+  h2{font-size:1.4rem}
+  .fbranch{grid-template-columns:1fr;gap:10px}
+  .match-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>⚖️ Ethics: Virtue, Care & Justice</h1>
+    <p>Units 5, 6 & 7 — Complete Interactive Study Guide | USeP</p>
+    <div class="hbadges">
+      <span class="hbadge hl">⭐ Flowchart Highlight</span>
+      <span class="hbadge">150-Item Quiz</span>
+      <span class="hbadge">Flashcards</span>
+      <span class="hbadge">Matching Game</span>
+      <span class="hbadge">Full Coverage</span>
+    </div>
+  </div>
+</header>
+
+<nav class="tabnav" id="mainNav">
+  <button class="tabbtn star active" onclick="showTab('t-flow')">⭐ Flowcharts</button>
+  <button class="tabbtn" onclick="showTab('t-u5-human')">🧬 Human Nature</button>
+  <button class="tabbtn" onclick="showTab('t-u5-aristotle')">🏛️ Aristotle</button>
+  <button class="tabbtn" onclick="showTab('t-u5-aquinas')">✝️ Aquinas</button>
+  <button class="tabbtn" onclick="showTab('t-u5-hume')">💛 Hume</button>
+  <button class="tabbtn" onclick="showTab('t-u6-gilligan')">🌿 Gilligan</button>
+  <button class="tabbtn" onclick="showTab('t-u6-relational')">🤝 Relational Autonomy</button>
+  <button class="tabbtn" onclick="showTab('t-u6-feminist')">✊ Feminist Roots</button>
+  <button class="tabbtn" onclick="showTab('t-u7-foundations')">⚖️ Justice Foundations</button>
+  <button class="tabbtn" onclick="showTab('t-u7-rawls')">📜 Rawls</button>
+  <button class="tabbtn" onclick="showTab('t-u7-restorative')">🌱 Restorative Justice</button>
+  <button class="tabbtn" onclick="showTab('t-flashcards')">🃏 Flashcards</button>
+  <button class="tabbtn star" onclick="showTab('t-quiz')">📝 150-Item Quiz</button>
+  <button class="tabbtn" onclick="showTab('t-game')">🎮 Game</button>
+</nav>
+
+<!-- ===================================================
+     FLOWCHARTS TAB
+=================================================== -->
+<div id="t-flow" class="tabpanel active">
+<div class="container">
+  <h2>⭐ Master Flowcharts — Core Exam Material</h2>
+  <p style="color:var(--muted);font-style:italic;margin-bottom:24px">These diagrams show the logical structure of all three units. Study them carefully — they frequently appear in quizzes.</p>
+
+  <div class="g2">
+    <!-- UNIT 5 FLOWCHART -->
+    <div class="card gold">
+      <h3 style="margin-top:0;color:var(--gold2)">Unit 5 — Virtue Ethics Framework</h3>
+      <div class="fcont">
+        <div class="fnode terminal">What is a Human Being?</div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div><div class="lbl">Three Views</div></div>
+        <div style="display:flex;gap:10px;width:100%;justify-content:center;flex-wrap:wrap">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+            <div class="fnode concept" style="min-width:0;padding:8px 12px;font-size:.75rem">Essentialism<br><small style="color:var(--muted)">fixed essence</small></div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+            <div class="fnode concept" style="min-width:0;padding:8px 12px;font-size:.75rem;border-color:var(--purple);color:var(--purple)">Materialism<br><small style="color:var(--muted)">physical only</small></div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+            <div class="fnode concept" style="min-width:0;padding:8px 12px;font-size:.75rem;border-color:var(--gold);color:var(--gold)">Idealism<br><small style="color:var(--muted)">mind/spirit</small></div>
+          </div>
+        </div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div><div class="lbl">leads to</div></div>
+        <div class="fnode process">Virtue Ethics — How Should I BE?</div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div style="display:flex;gap:8px;width:100%;justify-content:center;flex-wrap:wrap">
+          <div class="fnode io" style="min-width:0;padding:8px 12px;font-size:.75rem">Aristotle:<br>Eudaimonia + Reason</div>
+          <div class="fnode io" style="min-width:0;padding:8px 12px;font-size:.75rem;border-color:var(--gold);color:var(--gold)">Aquinas:<br>Faith+Cardinal Virtues</div>
+          <div class="fnode io" style="min-width:0;padding:8px 12px;font-size:.75rem;border-color:var(--rose);color:var(--rose)">Hume:<br>Benevolence+Sympathy</div>
+        </div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div class="fnode terminal">Flourishing / Good Life</div>
+      </div>
+    </div>
+
+    <!-- UNIT 6 FLOWCHART -->
+    <div class="card teal">
+      <h3 style="margin-top:0;color:var(--teal)">Unit 6 — Ethics of Care Framework</h3>
+      <div class="fcont">
+        <div class="fnode terminal">Traditional Ethics (Justice/Rights)</div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div><div class="lbl">Critique by Gilligan</div></div>
+        <div class="fnode decision" style="font-size:.78rem">Who shapes moral development?<br><small>Gender-biased model?</small></div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div style="display:flex;gap:12px;width:100%;justify-content:center;flex-wrap:wrap">
+          <div style="text-align:center">
+            <div style="font-size:.65rem;color:var(--blue);font-family:'JetBrains Mono',monospace">ETHIC OF JUSTICE</div>
+            <div class="fnode process" style="min-width:0;padding:8px 12px;font-size:.72rem">Rules & Rights<br>Impartiality</div>
+          </div>
+          <div style="text-align:center">
+            <div style="font-size:.65rem;color:var(--teal);font-family:'JetBrains Mono',monospace">ETHIC OF CARE</div>
+            <div class="fnode concept" style="min-width:0;padding:8px 12px;font-size:.72rem">Relationships<br>Responsiveness</div>
+          </div>
+        </div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div><div class="lbl">Integration</div></div>
+        <div class="fnode process">Relational Autonomy — Concrete Other</div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div class="fnode concept">Feminist Roots: Care as Public Value</div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div class="fnode terminal">Democracy + Care as Moral Framework</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- UNIT 7 FLOWCHART — Full Width -->
+  <div class="card" style="border-color:var(--purple);background:linear-gradient(135deg,rgba(139,111,212,.06),var(--surface));margin-top:14px">
+    <h3 style="margin-top:0;color:var(--purple)">Unit 7 — Justice & Fairness: Three Pillars</h3>
+    <div style="overflow-x:auto">
+    <div class="fcont" style="min-width:700px">
+      <div class="fnode terminal">JUSTICE — How Should We Live Together?</div>
+      <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+      <div style="display:flex;gap:20px;width:100%;max-width:750px;justify-content:center">
+        <div style="flex:1;text-align:center">
+          <div style="font-size:.65rem;color:var(--blue);font-family:'JetBrains Mono',monospace;margin-bottom:4px">DISTRIBUTIVE</div>
+          <div class="fnode process" style="padding:10px;font-size:.75rem">Fair allocation<br>of goods & burdens</div>
+        </div>
+        <div style="flex:1;text-align:center">
+          <div style="font-size:.65rem;color:var(--gold);font-family:'JetBrains Mono',monospace;margin-bottom:4px">RETRIBUTIVE</div>
+          <div class="fnode process" style="padding:10px;font-size:.75rem;border-color:var(--gold);color:var(--gold)">Fair punishment<br>proportional to harm</div>
+        </div>
+        <div style="flex:1;text-align:center">
+          <div style="font-size:.65rem;color:var(--teal);font-family:'JetBrains Mono',monospace;margin-bottom:4px">PROCEDURAL</div>
+          <div class="fnode process" style="padding:10px;font-size:.75rem;border-color:var(--teal);color:var(--teal)">Fair processes<br>impartial decision-making</div>
+        </div>
+      </div>
+      <div class="farr"><div class="line"></div><div class="tip">▼</div><div class="lbl">Rawls' Answer</div></div>
+      <div class="fnode decision" style="font-size:.78rem">Original Position<br><small>Veil of Ignorance</small></div>
+      <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+      <div style="display:flex;gap:16px;width:100%;max-width:660px;justify-content:center">
+        <div style="flex:1;text-align:center">
+          <div style="font-size:.65rem;color:var(--blue);font-family:'JetBrains Mono',monospace;margin-bottom:4px">PRINCIPLE 1: LIBERTY</div>
+          <div class="fnode process" style="padding:8px;font-size:.72rem">Equal basic<br>liberties for all</div>
+        </div>
+        <div style="flex:1;text-align:center">
+          <div style="font-size:.65rem;color:var(--purple);font-family:'JetBrains Mono',monospace;margin-bottom:4px">PRINCIPLE 2: DIFFERENCE</div>
+          <div class="fnode io" style="padding:8px;font-size:.72rem">Inequalities must benefit<br>the least advantaged</div>
+        </div>
+      </div>
+      <div class="farr"><div class="line"></div><div class="tip">▼</div><div class="lbl">Beyond Retribution</div></div>
+      <div style="display:flex;gap:16px;width:100%;max-width:660px;justify-content:center">
+        <div style="flex:1;text-align:center">
+          <div style="font-size:.65rem;color:var(--green);font-family:'JetBrains Mono',monospace;margin-bottom:4px">RESTORATIVE JUSTICE</div>
+          <div class="fnode concept" style="padding:8px;font-size:.72rem">Repair harm<br>Restore relationships</div>
+        </div>
+        <div style="flex:1;text-align:center">
+          <div style="font-size:.65rem;color:var(--rose);font-family:'JetBrains Mono',monospace;margin-bottom:4px">TRANSFORMATIVE JUSTICE</div>
+          <div class="fnode concept" style="padding:8px;font-size:.72rem;border-color:var(--rose);color:var(--rose)">Address root causes<br>Transform systems</div>
+        </div>
+      </div>
+      <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+      <div class="fnode terminal">Just Society: Care + Justice + Equal Dignity</div>
+    </div>
+    </div>
+  </div>
+
+  <!-- ARISTOTLE FUNCTION ARGUMENT FLOWCHART -->
+  <div class="g2" style="margin-top:14px">
+    <div class="card gold">
+      <h3 style="margin-top:0;color:var(--gold2)">Aristotle's Function Argument</h3>
+      <div class="fcont">
+        <div class="fnode process" style="font-size:.78rem">Premise 1:<br>All objects have a telos (purpose)</div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div class="fnode process" style="font-size:.78rem">Premise 2:<br>An object is good when it achieves its telos</div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div class="fnode process" style="font-size:.78rem;border-color:var(--purple);color:var(--purple)">Premise 3:<br>Telos of humans = to REASON</div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div class="fnode concept">Conclusion:<br>The good for humans = acting in accordance with reason</div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div class="fnode terminal">EUDAIMONIA — Flourishing</div>
+      </div>
+    </div>
+
+    <!-- AQUINAS VIRTUE SYSTEM -->
+    <div class="card" style="border-color:var(--rose)">
+      <h3 style="margin-top:0;color:var(--rose)">Aquinas' Virtue Hierarchy</h3>
+      <div class="fcont">
+        <div class="fnode terminal">Union with God (Ultimate End)</div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div><div class="lbl">oriented by</div></div>
+        <div class="fnode io" style="border-color:var(--gold);color:var(--gold)">Theological Virtues<br><small>Faith · Hope · Charity</small></div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div><div class="lbl">expressed through</div></div>
+        <div class="fnode process">Cardinal Virtues<br><small>Prudence · Justice · Fortitude · Temperance</small></div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center">
+          <span class="chip g">Intellect</span><span class="chip g">Will</span><span class="chip g">Appetite</span>
+        </div>
+        <div class="farr"><div class="line"></div><div class="tip">▼</div></div>
+        <div class="fnode concept">Virtues perfect human nature at every level: Body, Reason, Soul</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RAWLS PROCEDURAL JUSTICE TYPES -->
+  <div class="card" style="border-color:var(--blue);background:linear-gradient(135deg,rgba(74,158,255,.06),var(--surface));margin-top:14px">
+    <h3 style="margin-top:0;color:var(--blue)">Rawls — Three Types of Procedural Justice</h3>
+    <div style="overflow-x:auto">
+      <table class="ct2">
+        <tr><th>Type</th><th>Criterion for Just Outcome?</th><th>Reliable Procedure?</th><th>Example</th></tr>
+        <tr><td><strong>Perfect</strong></td><td>Yes — clear criterion</td><td>Yes — procedure guarantees it</td><td>Cake cutting: the cutter gets the last slice → cuts equally</td></tr>
+        <tr><td><strong>Imperfect</strong></td><td>Yes — clear criterion</td><td>No — can't guarantee the outcome</td><td>Criminal trial: we know what's just (convict guilty, acquit innocent) but no procedure guarantees it</td></tr>
+        <tr><td><strong>Pure</strong></td><td>No — no independent criterion</td><td>N/A — outcome is just because procedure was fair</td><td>Fair gambling game: outcome is just if the game was played fairly</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- RESTORATIVE VS RETRIBUTIVE VS TRANSFORMATIVE -->
+  <div class="card" style="border-color:var(--green);background:linear-gradient(135deg,rgba(62,207,142,.06),var(--surface));margin-top:14px">
+    <h3 style="margin-top:0;color:var(--green)">Justice Paradigms Compared</h3>
+    <div style="overflow-x:auto">
+      <table class="ct2">
+        <tr><th>Dimension</th><th style="color:var(--wrong)">Retributive</th><th style="color:var(--green)">Restorative</th><th style="color:var(--teal)">Transformative</th></tr>
+        <tr><td>Central Question</td><td>What law was broken?</td><td>What harm was done?</td><td>What conditions caused this harm?</td></tr>
+        <tr><td>Focus</td><td>Guilt & punishment</td><td>Repairing relationships</td><td>Root causes & systemic change</td></tr>
+        <tr><td>Who participates</td><td>State & offender</td><td>All stakeholders</td><td>Community-led</td></tr>
+        <tr><td>Goal</td><td>Proportional suffering</td><td>Repair & heal</td><td>Transform unjust systems</td></tr>
+        <tr><td>Key Thinker</td><td>Kant (desert)</td><td>Howard Zehr</td><td>Feminist/abolitionist movements</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     UNIT 5 — HUMAN NATURE
+=================================================== -->
+<div id="t-u5-human" class="tabpanel">
+<div class="container">
+  <h2>🧬 Human Nature & Virtue Theories (Unit 5, Ch.1)</h2>
+  <div class="ib">The foundational question: <strong>What is a human being?</strong> How we answer this shapes what virtues we think humans need to live well.</div>
+
+  <div class="callout">
+    <div class="ct">⭐ Eudaimonism — The Core Thesis</div>
+    A virtue may be defined as a character trait a human being needs for <strong>eudaimonia</strong> — to flourish or live well. This is the starting point of virtue ethics.
+  </div>
+
+  <h3>Three Philosophical Views of Human Nature</h3>
+  <div class="g3">
+    <div class="card gold">
+      <h4>Essentialism</h4>
+      <p>Things have an <strong>"essence"</strong> — core characteristics that make them what they are. Without these essential properties, a thing would not be what it is.</p>
+      <div class="chips"><span class="chip g">Fixed nature</span><span class="chip g">Virtues fulfill essence</span></div>
+      <div class="ib" style="margin-top:10px">Virtues are qualities that help us live <em>according to our nature</em>. A good life (<em>eudaimonia</em>) is achieved when we live in alignment with our human essence.</div>
+    </div>
+    <div class="card" style="border-color:var(--purple)">
+      <h4>Materialism</h4>
+      <p>Everything that exists is <strong>physical or material</strong>, including thoughts, emotions, and consciousness — understood as products of brain activity.</p>
+      <div class="chips"><span class="chip p">Biological organisms</span><span class="chip p">Learned virtues</span></div>
+      <div class="ib p" style="margin-top:10px">Virtues are <strong>learned behaviors developed through experience, habit, and social conditioning</strong>, not innate essential traits. Evolutionary perspective: cooperation → survival; empathy → social bonds.</div>
+    </div>
+    <div class="card teal">
+      <h4>Idealism</h4>
+      <p>Reality is fundamentally <strong>mental, spiritual, or idea-based</strong>, rather than purely material.</p>
+      <div class="chips"><span class="chip t">Rational beings</span><span class="chip t">Moral beings</span></div>
+      <div class="ib t" style="margin-top:10px">Virtues are <strong>expressions of universal moral truths</strong>. Objective moral standards exist. Moral development = inner transformation of the soul or character.</div>
+    </div>
+  </div>
+
+  <h3>Key Comparison</h3>
+  <table class="ct2">
+    <tr><th>View</th><th>What are Virtues?</th><th>Standard of Good Life</th><th>Key Thinker</th></tr>
+    <tr><td>Essentialism</td><td>Fulfill human essence</td><td>Living according to one's nature</td><td>Aristotle, Aquinas</td></tr>
+    <tr><td>Materialism</td><td>Learned social behaviors</td><td>Evolutionary fitness, social harmony</td><td>Hume (partly)</td></tr>
+    <tr><td>Idealism</td><td>Universal moral truths</td><td>Objective goodness, inner virtue</td><td>Kant (partially)</td></tr>
+  </table>
+
+  <h3>Application: Political Dynasties in the Philippines</h3>
+  <div class="card">
+    <p>The material applies these philosophical views to Philippine political dynasties — asking: does a "natural" human essence justify leadership by particular families (essentialist view), or are leadership virtues developed through circumstance and learning (materialist view), or are there universal standards of justice that political leaders must meet regardless of dynasty (idealist view)?</p>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     UNIT 5 — ARISTOTLE
+=================================================== -->
+<div id="t-u5-aristotle" class="tabpanel">
+<div class="container">
+  <h2>🏛️ Aristotle on Virtues and Emotions (Unit 5, Ch.2)</h2>
+
+  <div class="callout">
+    <div class="ct">⭐ Core Claim: "for all things that have a function or activity, the good and the 'well' is thought to reside in the function."</div>
+    Aristotle was a <strong>teleologist</strong> — he believed everything has a purpose (telos).
+  </div>
+
+  <h3>The Function Argument (4 Steps)</h3>
+  <div class="g2">
+    <div class="card gold">
+      <ol style="padding-left:18px;line-height:2">
+        <li><strong>All objects have a telos</strong> (purpose/function)</li>
+        <li><strong>An object is good</strong> when it properly secures its telos</li>
+        <li><strong>The telos of a human being is to reason</strong></li>
+        <li><strong>The good for a human being</strong> is, therefore, acting in accordance with reason</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h4>The Pianist Example</h4>
+      <p>Naomi is a talented pianist. Some days she plays "Twinkle Twinkle" (makes her happy), other days she plays difficult Chopin-Godowsky Études (also makes her happy). <strong>She is only flourishing as a pianist with the latter</strong> — because she is fulfilling her function as a pianist at the highest level.</p>
+      <div class="ib t">Both performances make her happy, but only the complex ones realize her telos as a pianist.</div>
+    </div>
+  </div>
+
+  <h3>Eudaimonia</h3>
+  <div class="card teal">
+    <p>Aristotle uses the Greek term <strong>eudaimonia</strong> to describe the state we experience when we achieve a good life. It is <em>the aim and end of human existence</em>.</p>
+    <div class="chips">
+      <span class="chip t">Often translated as "happiness"</span>
+      <span class="chip t">Better translated as "flourishing"</span>
+      <span class="chip t">"Well-being"</span>
+    </div>
+    <p style="margin-top:12px">A life is <em>eudaimon</em> when it involves <strong>"…the active exercise of the mind in conformity with perfect goodness or virtue."</strong></p>
+  </div>
+
+  <h3>Virtues as Character Dispositions</h3>
+  <div class="g2">
+    <div class="card">
+      <h4>What are Virtues?</h4>
+      <p>According to Aristotle, virtues are <strong>character dispositions or personality traits</strong>. They are stable tendencies to feel, think, and act in certain ways.</p>
+      <ul class="sl tl">
+        <li>Not just what you do, but who you ARE</li>
+        <li>Developed through habit and practice</li>
+        <li>The "mean" between excess and deficiency (e.g., courage is between recklessness and cowardice)</li>
+      </ul>
+    </div>
+    <div class="card gold">
+      <h4>Agent-Centered Theory</h4>
+      <p>Aristotelian Virtue Ethics is <strong>agent-centered</strong> — it focuses primarily on people and their characters rather than singular actions.</p>
+      <div class="ib" style="margin-top:10px">
+        <strong>Key distinction:</strong><br>
+        Justice-based ethics: <em>"What should I DO?"</em><br>
+        Virtue ethics: <em>"How should I BE?"</em>
+      </div>
+    </div>
+  </div>
+
+  <h3>Eudaimonia and Virtue — The Connection</h3>
+  <table class="ct2">
+    <tr><th>Without Virtue</th><th>With Virtue</th></tr>
+    <tr><td>May experience pleasure but not genuine flourishing</td><td>Exercise of mind in conformity with goodness</td></tr>
+    <tr><td>Living below one's potential (like "Twinkle Twinkle")</td><td>Living up to one's full human function</td></tr>
+    <tr><td>Fulfilling desires but not human nature</td><td>Realizing one's telos as a rational being</td></tr>
+  </table>
+</div>
+</div>
+
+<!-- ===================================================
+     UNIT 5 — AQUINAS
+=================================================== -->
+<div id="t-u5-aquinas" class="tabpanel">
+<div class="container">
+  <h2>✝️ Aquinas' Religious Virtues (Unit 5, Ch.3)</h2>
+
+  <div class="callout">
+    <div class="ct">⭐ Core Framework: Virtues are stable habits (dispositions) that perfect human powers and direct us toward our ultimate end: <strong>union with God</strong>.</div>
+    Aquinas builds on Aristotle and adds a Christian theological dimension.
+  </div>
+
+  <h3>Two Categories of Virtues</h3>
+  <div class="g2">
+    <div class="card rose">
+      <h3 style="margin-top:0;color:var(--rose)">Theological (Religious) Virtues</h3>
+      <p>Orient us toward God. Infused by God's grace (not just developed by habit).</p>
+
+      <div class="acc">
+        <div class="acc-h" onclick="toggleAcc(this)">
+          <span>🙏 Faith</span><span class="arr">▼</span>
+        </div>
+        <div class="acc-b">
+          <p>The virtue by which we <strong>believe in God and all that He reveals</strong>, not merely by evidence but by trusting divine authority.</p>
+          <p style="margin-top:8px"><strong>Faculty perfected:</strong> Intellect (our capacity to know truth)</p>
+        </div>
+      </div>
+      <div class="acc">
+        <div class="acc-h" onclick="toggleAcc(this)">
+          <span>⭐ Hope</span><span class="arr">▼</span>
+        </div>
+        <div class="acc-b">
+          <p>The virtue by which we <strong>confidently expect eternal life and God's help</strong> to attain it.</p>
+          <p style="margin-top:8px"><strong>Faculty perfected:</strong> Will (our capacity to desire the good)</p>
+        </div>
+      </div>
+      <div class="acc">
+        <div class="acc-h" onclick="toggleAcc(this)">
+          <span>💛 Charity (Love)</span><span class="arr">▼</span>
+        </div>
+        <div class="acc-b">
+          <p>The virtue by which we <strong>love God above all things and love others for God's sake</strong>.</p>
+          <p style="margin-top:8px"><strong>Faculty perfected:</strong> Will</p>
+          <p style="margin-top:6px">The greatest of the theological virtues.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card gold">
+      <h3 style="margin-top:0;color:var(--gold2)">Cardinal Virtues</h3>
+      <p>Shape how we live our orientation toward God in <strong>daily life</strong>. Acquired through practice and reason.</p>
+
+      <div class="acc">
+        <div class="acc-h" onclick="toggleAcc(this)">
+          <span>🧠 Prudence (Practical Wisdom)</span><span class="arr">▼</span>
+        </div>
+        <div class="acc-b">
+          <p>The virtue that enables us to <strong>discern the right action in a given situation</strong>.</p>
+          <p style="margin-top:8px"><strong>Faculty perfected:</strong> Reason (practical intellect)</p>
+          <p style="margin-top:6px">The "charioteer" of the virtues — guides all others.</p>
+        </div>
+      </div>
+      <div class="acc">
+        <div class="acc-h" onclick="toggleAcc(this)">
+          <span>⚖️ Justice</span><span class="arr">▼</span>
+        </div>
+        <div class="acc-b">
+          <p>The virtue of <strong>giving each person what is due to them</strong>.</p>
+          <p style="margin-top:8px"><strong>Faculty perfected:</strong> Will</p>
+        </div>
+      </div>
+      <div class="acc">
+        <div class="acc-h" onclick="toggleAcc(this)">
+          <span>💪 Fortitude (Courage)</span><span class="arr">▼</span>
+        </div>
+        <div class="acc-b">
+          <p>The virtue that gives us <strong>strength to endure difficulties and face fear</strong>.</p>
+          <p style="margin-top:8px"><strong>Faculty perfected:</strong> Will (in relation to fear and pain)</p>
+        </div>
+      </div>
+      <div class="acc">
+        <div class="acc-h" onclick="toggleAcc(this)">
+          <span>🌊 Temperance</span><span class="arr">▼</span>
+        </div>
+        <div class="acc-b">
+          <p>The virtue that <strong>moderates our desires and pleasures</strong>.</p>
+          <p style="margin-top:8px"><strong>Faculty perfected:</strong> Appetite (desires)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3>The Virtue System as a Whole</h3>
+  <div class="g2">
+    <div class="card">
+      <h4>Two-Level Structure</h4>
+      <p>The <strong>theological virtues orient us to God</strong>, while the <strong>cardinal virtues shape how we live</strong> that orientation in daily life. They work as one integrated system.</p>
+      <div class="ib t" style="margin-top:10px">Virtues perfect our human nature at every level — <strong>body, reason, and soul</strong> — leading us toward our ultimate fulfillment.</div>
+    </div>
+    <div class="card gold">
+      <h4>Aquinas vs. Aristotle</h4>
+      <table class="ct2" style="margin:0">
+        <tr><th>Aristotle</th><th>Aquinas</th></tr>
+        <tr><td>Ultimate end: Eudaimonia</td><td>Ultimate end: Union with God</td></tr>
+        <tr><td>Natural reason guides virtues</td><td>Faith + Reason guide virtues</td></tr>
+        <tr><td>No theological virtues</td><td>Faith, Hope, Charity added</td></tr>
+        <tr><td>Virtues are habits only</td><td>Virtues + God's grace</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     UNIT 5 — HUME
+=================================================== -->
+<div id="t-u5-hume" class="tabpanel">
+<div class="container">
+  <h2>💛 Hume's Benevolence and Sympathy (Unit 5, Ch.4)</h2>
+
+  <div class="callout">
+    <div class="ct">⭐ Hume's Core Claim: Morality is grounded in <strong>feeling and sentiment</strong>, not pure reason. We care about virtue because of our natural capacity for benevolence and sympathy.</div>
+  </div>
+
+  <div class="g2">
+    <div class="card gold">
+      <h3 style="margin-top:0;color:var(--gold2)">Benevolence</h3>
+      <p><strong>Benevolence</strong> is the natural human tendency to care for the happiness and well-being of others. It is our <em>built-in inclination to do good for others</em>.</p>
+      <h4>Why it matters for Virtue:</h4>
+      <ul class="sl">
+        <li>Benevolence is a <strong>core virtue</strong> because it promotes social happiness</li>
+        <li>A person is morally good if they <strong>consistently act with concern for others</strong></li>
+        <li>Benevolence is natural — not just rational duty (unlike Kant)</li>
+      </ul>
+    </div>
+    <div class="card teal">
+      <h3 style="margin-top:0;color:var(--teal)">Sympathy</h3>
+      <p><strong>Sympathy</strong> is our ability to share and understand the feelings of others — the capacity to "feel with" others. Similar to what we now call <em>empathy</em>.</p>
+      <h4>Why it matters for Virtue:</h4>
+      <ul class="sl tl">
+        <li>Sympathy <strong>explains why we care about others at all</strong></li>
+        <li>Allows moral judgments to be <strong>shared socially</strong></li>
+        <li>It is the psychological mechanism behind our moral sentiments</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Hume vs. Other Virtue Theorists</h3>
+  <table class="ct2">
+    <tr><th>Dimension</th><th>Aristotle</th><th>Aquinas</th><th>Hume</th></tr>
+    <tr><td>Basis of Morality</td><td>Reason & function</td><td>Reason & Faith</td><td>Sentiment & feeling</td></tr>
+    <tr><td>Role of Emotion</td><td>Must be governed by reason</td><td>Perfected by grace</td><td>Central & foundational</td></tr>
+    <tr><td>Ultimate end</td><td>Eudaimonia</td><td>Union with God</td><td>Social happiness</td></tr>
+    <tr><td>Key virtue driver</td><td>Rational habituation</td><td>God's grace + practice</td><td>Natural benevolence & sympathy</td></tr>
+  </table>
+
+  <div class="ib t" style="margin-top:16px"><strong>Hume's Legacy:</strong> His emphasis on sentiment and sympathy as moral foundations anticipates the Ethics of Care (Unit 6), which also emphasizes emotion and responsiveness as morally essential.</div>
+</div>
+</div>
+
+<!-- ===================================================
+     UNIT 6 — GILLIGAN
+=================================================== -->
+<div id="t-u6-gilligan" class="tabpanel">
+<div class="container">
+  <h2>🌿 Gilligan's Critique of Moral Development (Unit 6, Ch.1)</h2>
+
+  <div class="callout">
+    <div class="ct">⭐ Core Argument: Kohlberg's model of moral development is gender-biased. There are TWO valid moral orientations — Justice (rights) and Care — and neither is superior.</div>
+  </div>
+
+  <h3>Kohlberg's Model (What Gilligan Critiques)</h3>
+  <div class="card">
+    <p>Lawrence Kohlberg, building on Jean Piaget, constructed a <strong>stage-based model</strong> of moral development. He believed the highest forms of moral reasoning involve decisions based on <strong>universal, abstract principles of justice and rights</strong> — setting aside feelings, relationships, and contexts to apply impartial, logical reasoning.</p>
+    <div class="ib" style="margin-top:10px">Problem: Kohlberg's research subjects were almost exclusively male. Women appeared to reason at a "lower" level — but Gilligan argued they were using a <em>different</em> orientation, not an inferior one.</div>
+  </div>
+
+  <h3>Two Moral Orientations Compared</h3>
+  <div class="g2">
+    <div class="card blue">
+      <h4 style="color:var(--blue)">Ethic of Justice / Rights</h4>
+      <ul class="sl bl">
+        <li>Rooted in Western philosophy: Hobbes, Locke, Rousseau, Kant, Utilitarians</li>
+        <li>Central question: <strong>"What is just? What are the rights and rules?"</strong></li>
+        <li>Focuses on competing claims, hierarchies of principles</li>
+        <li>Strengths: criticizes unjust laws, demands equal treatment, articulates universal rights</li>
+        <li>Limitation: abstracts away from relationships; risks losing sight of concrete human beings</li>
+      </ul>
+    </div>
+    <div class="card teal">
+      <h4 style="color:var(--teal)">Ethic of Care</h4>
+      <ul class="sl tl">
+        <li>Rooted in family, friendship, intimate relationships</li>
+        <li>Central question: <strong>"How can I respond with care? How can I avoid harm to those I'm connected to?"</strong></li>
+        <li>Focuses on relationships, responsibilities, full texture of situations</li>
+        <li>Strengths: recognizes moral significance of relationships; emotion is essential, not an obstacle</li>
+        <li>Limitation: risks losing critical distance to challenge unjust arrangements; may legitimize self-sacrifice</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Gilligan's Key Insight — Beyond the Dichotomy</h3>
+  <div class="card gold">
+    <p>These two orientations represent <strong>not a hierarchy of development but a duality of moral perspectives</strong>. Each reveals something essential about moral life that the other may obscure.</p>
+    <div class="ib" style="margin-top:10px">
+      <strong>Important caveat:</strong> Gilligan was careful to avoid essentialism — she did NOT claim all women use care or all men use justice. Both orientations are available to people of any gender; the distribution is influenced by culture, class, race, and life experience.
+    </div>
+    <p style="margin-top:12px">Gilligan's work <strong>challenges the foundations of Western moral philosophy</strong> by showing that the traditional "rational, autonomous individual" model excluded women from full moral personhood.</p>
+  </div>
+
+  <h3>Application: Fake News & Social Media Policy</h3>
+  <div class="card">
+    <p><strong>Justice Orientation:</strong> Focus on individuals' right to free speech vs. the public's right to accurate information. Apply universal rules about speech. Punish those who spread misinformation.</p>
+    <p style="margin-top:8px"><strong>Care Orientation:</strong> Ask: who is being harmed by fake news? What relationships and communities are being damaged? How can we respond to the specific vulnerability of marginalized groups? How do we maintain connection while preventing harm?</p>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     UNIT 6 — RELATIONAL AUTONOMY
+=================================================== -->
+<div id="t-u6-relational" class="tabpanel">
+<div class="container">
+  <h2>🤝 Relational Autonomy and Moral Agency (Unit 6, Ch.2)</h2>
+
+  <div class="callout">
+    <div class="ct">⭐ Core Shift: Humans are fundamentally RELATIONAL, not atomistic. Moral agency cannot be understood as the exercise of an isolated will.</div>
+  </div>
+
+  <h3>Generalized Other vs. Concrete Other (Seyla Benhabib)</h3>
+  <div class="g2">
+    <div class="card blue">
+      <h4 style="color:var(--blue)">The Generalized Other</h4>
+      <p>Dominates <strong>justice-oriented ethics</strong>. When we take this standpoint, we view the other person as a <strong>rational, autonomous being, essentially like ourselves</strong>.</p>
+      <ul class="sl bl">
+        <li>Abstract individual with rights</li>
+        <li>Moral reasoning is impartial</li>
+        <li>Ignores specific history and relationships</li>
+        <li>Basis of Kantian deontology and utilitarianism</li>
+      </ul>
+    </div>
+    <div class="card teal">
+      <h4 style="color:var(--teal)">The Concrete Other</h4>
+      <p>Perspective of <strong>care ethics</strong>. When we take this standpoint, we view the other as a <strong>specific individual with a unique biography, particular emotional constitution, concrete needs and desires, and a web of relationships</strong>.</p>
+      <ul class="sl tl">
+        <li>Real, specific person in a specific situation</li>
+        <li>Moral reasoning attends to particulars</li>
+        <li>Relationships and history matter</li>
+        <li>Basis of care ethics</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>The Relational Self</h3>
+  <div class="card">
+    <p>Care ethics proposes the <strong>relational self</strong> as an alternative to the autonomous self of traditional ethics. Human beings are not born as independent agents — they are born as utterly dependent infants whose very survival depends on the care of others.</p>
+    <div class="ib t" style="margin-top:10px"><strong>Relational Autonomy:</strong> The capacity to govern oneself, make choices that reflect one's values, and pursue one's goals — NOT in isolation, but within relationships. Our autonomy DEVELOPS through relationships.</div>
+  </div>
+
+  <h3>Key Capacities of Care Ethics</h3>
+  <div class="g3">
+    <div class="card gold">
+      <h4>Responsiveness</h4>
+      <p>The ability to perceive and be moved by the needs of another person. Requires <strong>moral perception</strong> attuned to subtle signals of suffering, vulnerability, and need. More than mere observation.</p>
+    </div>
+    <div class="card teal">
+      <h4>Emotional Sensitivity</h4>
+      <p>In traditional ethics, emotions = irrational intrusions. In care ethics, <strong>emotions like empathy, compassion, and love are essential forms of moral knowledge</strong> — not obstacles to reasoning.</p>
+    </div>
+    <div class="card">
+      <h4>Contextual & Narrative Thinking</h4>
+      <p>Understand the story: What is the history? How did this come to be? Moral situations are not like math problems — they require interpretation, judgment, and wisdom.</p>
+    </div>
+  </div>
+
+  <h3>Reason and Emotion — Integrated, Not Opposed</h3>
+  <div class="card rose">
+    <p>One of care ethics' most important contributions is its refusal to accept the traditional <strong>dichotomy between reason and emotion</strong>. This dichotomy (from Plato onward) posits a fundamental opposition between rational and emotional.</p>
+    <div class="ib r" style="margin-top:10px">Gilligan describes a moral progression: from <em>concern about self</em> (pre-conventional) → <em>concern about others</em> (conventional) → <em>ethic of care embracing both self and others</em> (post-conventional)</div>
+    <p style="margin-top:12px">Sharon's quote: <em>"The only way I know is to try to be as awake as possible, to try to know the range of what you feel, to try to consider all that's involved, to be as aware as you can of what's going on."</em></p>
+  </div>
+
+  <h3>Political Implications</h3>
+  <div class="card">
+    <p>Joan Tronto defines care as <strong>"a kind of activity that includes everything we do to maintain, perpetuate, and repair our world so that we can live in it as well as possible."</strong> This encompasses not just direct care but the social arrangements — policies, institutions, economic structures — that make care possible.</p>
+    <p style="margin-top:10px">Virginia Held (2006) proposes care ethics as a <strong>comprehensive moral theory</strong>, not merely an addendum to justice — with its own foundational values, conception of the person, and vision of the good society.</p>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     UNIT 6 — FEMINIST ROOTS
+=================================================== -->
+<div id="t-u6-feminist" class="tabpanel">
+<div class="container">
+  <h2>✊ Feminist Roots and Cultural Contexts (Unit 6, Ch.3)</h2>
+
+  <div class="callout">
+    <div class="ct">⭐ Care ethics is not merely an alternative moral theory. It is a theory born from feminist movements of the 1960s-70s, challenging the devaluation of women's experiences and labor.</div>
+  </div>
+
+  <h3>Patriarchy as Cultural Logic</h3>
+  <div class="card rose">
+    <p>Patriarchy is more than a system of male dominance in politics and economics. It is a <strong>cultural logic operating through a gender binary and a gender hierarchy</strong>:</p>
+    <div class="g2" style="margin-top:12px">
+      <div>
+        <h4 style="color:var(--blue)">Masculine = Public sphere</h4>
+        <ul class="sl bl">
+          <li>Power, politics, commerce, law</li>
+          <li>Deemed worthy of philosophical attention</li>
+          <li>Historically prestigious</li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:var(--rose)">Feminine = Private sphere</h4>
+        <ul class="sl rl">
+          <li>Home, family, personal life</li>
+          <li>Deemed "natural" and "pre-political"</li>
+          <li>Excluded from serious theory</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3>Moral Injury</h3>
+  <div class="card gold">
+    <p>Gilligan identifies <strong>moral injury</strong> — a wound inflicted on the psyche by the demand to split off essential parts of oneself:</p>
+    <div class="g2" style="margin-top:10px">
+      <div class="ib r">For <strong>men</strong>: suppressing capacities for empathy, vulnerability, and emotional connection. Loss of emotional intimacy.</div>
+      <div class="ib p">For <strong>women</strong>: loss of voice. Internalizing an ethic that equates goodness with selflessness — "psychologically incoherent" (Gilligan) because it asks women to be present in relationships while absent from themselves.</div>
+    </div>
+  </div>
+
+  <h3>Patriarchy vs. Democracy</h3>
+  <div class="card teal">
+    <p>Gilligan's most provocative claim: <strong>patriarchy is fundamentally incompatible with democracy</strong>. Democracy rests on equal voice, participation, and recognition of human dignity — but patriarchy suppresses these through psychological patterns and cultural assumptions.</p>
+    <div class="ib t" style="margin-top:10px">The real conflict is NOT between justice and care as competing moral orientations, but between <strong>patriarchy and democracy</strong> as competing social visions.</div>
+  </div>
+
+  <h3>From Private Virtue to Public Value</h3>
+  <div class="g2">
+    <div class="card">
+      <h4>Redistributing Care Work</h4>
+      <p>The burden of unpaid care has historically fallen on women, constraining their economic opportunities and political participation.</p>
+    </div>
+    <div class="card">
+      <h4>Revaluing Vulnerability</h4>
+      <p>Patriarchy teaches vulnerability = weakness. Care ethics insists vulnerability is a <strong>universal human condition</strong>, not a personal failure.</p>
+    </div>
+    <div class="card">
+      <h4>Expanding Moral Concern</h4>
+      <p>Care ethics challenges the assumption that moral responsibility is limited to those closest to us. Care begins in intimacy but extends to strangers, distant others, and the global community.</p>
+    </div>
+    <div class="card gold">
+      <h4>Caring for Democracy</h4>
+      <p>A political vision organized around mutual interdependence. Values cooperation, connection, and responsiveness. Democracy requires not only equal rights but also the capacity to listen, respond to needs, and sustain relationships across difference.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     UNIT 7 — JUSTICE FOUNDATIONS
+=================================================== -->
+<div id="t-u7-foundations" class="tabpanel">
+<div class="container">
+  <h2>⚖️ Justice: Conceptual Foundations (Unit 7, Ch.1)</h2>
+
+  <div class="callout">
+    <div class="ct">⭐ Justice addresses the fundamental question of social life: <strong>How should we live together?</strong></div>
+    Justice derives from Latin <em>justitia</em> (righteousness/equity) and Greek <em>dikaiosyne</em> (central in Plato and Aristotle).
+  </div>
+
+  <h3>Three Types of Justice</h3>
+  <div class="g3">
+    <div class="card blue">
+      <h4 style="color:var(--blue)">Distributive Justice</h4>
+      <p>The <strong>fair allocation of benefits and burdens</strong> in society — honors, wealth, and other divisible goods among community members.</p>
+      <div class="ib b" style="margin-top:8px">Question: What principles should guide distribution? Merit? Need? Contribution? Equality?</div>
+      <p style="margin-top:8px">Michael Walzer: different goods should be distributed by different principles — medical care by need, educational opportunity by merit or need ("complex equality").</p>
+    </div>
+    <div class="card gold">
+      <h4 style="color:var(--gold)">Retributive Justice</h4>
+      <p>The <strong>fair administration of punishment</strong> — rectification of wrongs through punishment or compensation. Punishment should be proportional to the offense.</p>
+      <div class="ib" style="margin-top:8px">Kant: punishment is not merely a means to social utility but a matter of <strong>desert</strong>. Wrongdoers deserve to suffer proportionally.</div>
+      <p style="margin-top:8px"><strong>Alternatives:</strong> Utilitarianism (justified by consequences: deterrence, incapacitation, rehabilitation); Restorative (repair harm).</p>
+    </div>
+    <div class="card teal">
+      <h4 style="color:var(--teal)">Procedural Justice</h4>
+      <p>The <strong>fairness of the processes</strong> through which decisions are made — even when outcomes are just, unfair procedures undermine the system.</p>
+      <div class="ib t" style="margin-top:8px">Requires: impartial processes, voice for those affected, decisions based on relevant reasons not arbitrary factors.</div>
+    </div>
+  </div>
+
+  <h3>Historical Development of Justice</h3>
+  <div class="card">
+    <table class="ct2">
+      <tr><th>Period</th><th>Key Thinkers</th><th>Focus</th></tr>
+      <tr><td>Ancient Greece</td><td>Plato, Aristotle</td><td>Distributive & corrective justice; virtue</td></tr>
+      <tr><td>Medieval</td><td>Aquinas</td><td>Natural law, divine order</td></tr>
+      <tr><td>Early Modern</td><td>Hobbes, Locke, Rousseau</td><td>Social contract, rights, limits of authority</td></tr>
+      <tr><td>18th–19th c.</td><td>Kant, Bentham, Mill</td><td>Deontology, utilitarianism</td></tr>
+      <tr><td>20th c.</td><td>Rawls, Gilligan, Nozick</td><td>Fairness, care, libertarianism</td></tr>
+    </table>
+  </div>
+
+  <h3>Justice and Care — Beyond the Dichotomy</h3>
+  <div class="card rose">
+    <p>Virginia Held (2006): Care and justice are <strong>not opposed but mutually dependent</strong>. A just society must also be a caring society.</p>
+    <ul class="sl rl">
+      <li><strong>Justice without care</strong> risks becoming cold and detached, applying rules without attention to particular needs</li>
+      <li><strong>Care without justice</strong> risks losing the critical distance needed to challenge unjust arrangements</li>
+      <li><strong>A just healthcare system</strong> must be organized by fairness AND respond to particular patient needs</li>
+    </ul>
+  </div>
+
+  <h3>Views on Socioeconomic Inequality</h3>
+  <div class="g2">
+    <div class="card">
+      <h4>Libertarian View (Nozick)</h4>
+      <p>Inequalities are just if they arise from voluntary transactions and legitimate acquisition of property. No independent standard of distributive justice — just respect property rights.</p>
+    </div>
+    <div class="card">
+      <h4>Egalitarian View (G.A. Cohen)</h4>
+      <p>Equality is the default; deviations require justification. Inequalities are unjust unless they reflect genuine choices individuals can be held responsible for.</p>
+    </div>
+    <div class="card">
+      <h4>Sufficientarian View (Frankfurt)</h4>
+      <p>Primary concern: ensure no one falls below a certain threshold of well-being. Once that threshold is met, inequalities are less morally problematic.</p>
+    </div>
+    <div class="card gold">
+      <h4>Prioritarian View (Parfit)</h4>
+      <p>Give greater weight to improving the condition of those who are worse off. Justifies some inequalities if they benefit the least advantaged.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     UNIT 7 — RAWLS
+=================================================== -->
+<div id="t-u7-rawls" class="tabpanel">
+<div class="container">
+  <h2>📜 Rawls' Theory of Justice as Fairness (Unit 7, Ch.2)</h2>
+
+  <div class="callout">
+    <div class="ct">⭐ John Rawls — A Theory of Justice (1971) — called "the most influential work of political philosophy of the 20th century." Offers a systematic alternative to utilitarianism.</div>
+  </div>
+
+  <h3>The Original Position</h3>
+  <div class="card gold">
+    <p>A hypothetical device: Rawls asks us to imagine free and equal citizens coming together to choose <strong>principles of justice that will govern the basic structure of their society</strong>.</p>
+    <p style="margin-top:10px">The <strong>veil of ignorance</strong> is the key mechanism — behind the veil, you do NOT know:</p>
+    <div class="g2" style="margin-top:10px">
+      <ul class="sl">
+        <li>Your social class or economic position</li>
+        <li>Your natural abilities (intelligence, strength, talents)</li>
+        <li>Your conception of the good (what makes life meaningful)</li>
+        <li>Your psychological propensities (risk-averse or risk-seeking)</li>
+      </ul>
+      <ul class="sl">
+        <li>The particular circumstances of your society</li>
+        <li>Your generation (first, middle, or last)</li>
+        <li>Your gender, race, or ethnicity</li>
+        <li>Any particular advantages or disadvantages</li>
+      </ul>
+    </div>
+    <div class="ib" style="margin-top:12px"><strong>Maximin strategy:</strong> Rational individuals behind the veil would maximize the minimum outcome — ensuring the worst possible position is as good as possible.</div>
+  </div>
+
+  <h3>The Two Principles of Justice (in Lexical Order)</h3>
+  <div class="g2">
+    <div class="card blue">
+      <h4 style="color:var(--blue)">First Principle — Liberty Principle</h4>
+      <p><em>"Each person has an equal right to the most extensive total system of equal basic liberties compatible with a similar system of liberty for all."</em></p>
+      <div class="ib b" style="margin-top:10px">Guarantees equal basic liberties fundamental to developing two moral powers: (1) a conception of the good, (2) a sense of justice.</div>
+      <p style="margin-top:8px">⚠️ <strong>Lexical priority:</strong> Basic liberties CANNOT be traded for economic gains. Liberty is absolute priority.</p>
+    </div>
+    <div class="card purple" style="border-color:var(--purple);background:linear-gradient(135deg,rgba(139,111,212,.06),var(--surface))">
+      <h4 style="color:var(--purple)">Second Principle — Difference Principle</h4>
+      <p>Social and economic inequalities are to be arranged so that they are:<br>(a) <strong>attached to offices open to all under fair equality of opportunity</strong>, and<br>(b) <strong>to the greatest benefit of the least advantaged members of society</strong>.</p>
+      <div class="ib p" style="margin-top:10px">Inequalities are only permitted if they BENEFIT the least advantaged. This is Rawls' most distinctive and controversial contribution.</div>
+    </div>
+  </div>
+
+  <h3>Justification Methods</h3>
+  <div class="g3">
+    <div class="card">
+      <h4>Contractarian Justification</h4>
+      <p>Appealing to what free and equal persons would agree to under fair conditions — the original position.</p>
+    </div>
+    <div class="card">
+      <h4>Reflective Equilibrium</h4>
+      <p>We work back and forth between general principles and particular judgments, revising both until we achieve coherence.</p>
+    </div>
+    <div class="card">
+      <h4>Overlapping Consensus</h4>
+      <p>A conception that citizens with different comprehensive doctrines (religious, secular, etc.) could endorse for different reasons.</p>
+    </div>
+  </div>
+
+  <h3>Feminist Critique of Rawls</h3>
+  <div class="card rose">
+    <p><strong>Susan Moller Okin (1989):</strong> Rawls largely ignored the family as a site of justice. The family is itself a gendered institution that produces inequalities his theory should address.</p>
+    <p style="margin-top:8px">Feminist critics argued Rawls' conception of the "self" behind the veil was too abstract — disconnected from the relationships that actually constitute persons. Care ethics sees the self as fundamentally relational, not atomistic.</p>
+  </div>
+
+  <h3>The Capabilities Approach (Sen & Nussbaum)</h3>
+  <div class="card teal">
+    <p>An alternative that shifts focus from resources to what people are <strong>actually able to do and to be</strong> — their capabilities or real freedoms.</p>
+    <h4>Nussbaum's 10 Central Capabilities:</h4>
+    <div class="g2" style="margin-top:8px">
+      <ul class="sl tl">
+        <li><strong>Life:</strong> Normal length human life</li>
+        <li><strong>Bodily Health:</strong> Good health, nutrition, shelter</li>
+        <li><strong>Bodily Integrity:</strong> Freedom from violent assault; reproductive choice</li>
+        <li><strong>Senses, Imagination, Thought:</strong> Free expression</li>
+        <li><strong>Emotions:</strong> Attachments to things and people</li>
+      </ul>
+      <ul class="sl tl">
+        <li><strong>Practical Reason:</strong> Form a conception of the good</li>
+        <li><strong>Affiliation:</strong> Live with and care for others</li>
+        <li><strong>Other Species:</strong> Concern for animals and nature</li>
+        <li><strong>Play:</strong> Laugh, play, recreational activities</li>
+        <li><strong>Control over Environment:</strong> Political participation; equal property rights</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Inequality and Democracy</h3>
+  <div class="card gold">
+    <p><strong>Thomas Piketty</strong> (Capital in the Twenty-First Century, 2014): The rate of return on capital exceeds economic growth → wealth concentrates at the top. This is a structural feature of capitalist economies requiring progressive taxation to counteract.</p>
+    <p style="margin-top:8px"><strong>Elizabeth Anderson</strong>: "Relational inequalities" — inequalities in standing, respect, and power — are as important as distributive inequalities.</p>
+    <p style="margin-top:8px"><strong>Robert Dahl</strong>: Democracy requires rough equality of resources; without it, the wealthy can dominate political processes and undermine equal citizenship.</p>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     UNIT 7 — RESTORATIVE JUSTICE
+=================================================== -->
+<div id="t-u7-restorative" class="tabpanel">
+<div class="container">
+  <h2>🌱 Restorative and Transformative Justice (Unit 7, Ch.3)</h2>
+
+  <div class="callout">
+    <div class="ct">⭐ Dominant paradigm has been retributive justice. Restorative justice asks: what harm occurred? Transformative justice asks: what conditions made this harm possible?</div>
+  </div>
+
+  <h3>The Retributive Paradigm (and Its Limitations)</h3>
+  <div class="card gold">
+    <h4>Three Core Features:</h4>
+    <ol style="padding-left:18px;line-height:2">
+      <li>Crime = violation of <em>law</em> (offense against the state)</li>
+      <li>Focus on determining guilt and assigning blame</li>
+      <li>Punishment is a good in itself (proportionality principle)</li>
+    </ol>
+    <h4 style="margin-top:14px">Four Key Criticisms:</h4>
+    <ul class="sl">
+      <li><strong>State violence & mass incarceration:</strong> Disproportionately targets communities of color, the poor, marginalized groups</li>
+      <li><strong>Neglect of victims:</strong> Victims feel excluded, frustrated, unsatisfied</li>
+      <li><strong>Reproduction of harm:</strong> Prisons replicate violence through abuse and dehumanization</li>
+      <li><strong>Philosophical problem of desert:</strong> How do we determine what punishment is deserved? Why should suffering be the response?</li>
+    </ul>
+  </div>
+
+  <h3>Restorative Justice</h3>
+  <div class="card teal">
+    <p><strong>Definition (Howard Zehr):</strong> "A process to involve, to the extent possible, those who have a stake in a specific offense and to collectively identify and address harms, needs, and obligations, in order to heal and put things as right as possible."</p>
+    <h4 style="margin-top:12px">Core Principles:</h4>
+    <div class="g2">
+      <ul class="sl tl">
+        <li><strong>Harm as central focus:</strong> "What harm occurred?" (not "What law was broken?")</li>
+        <li><strong>Participation and inclusion:</strong> All stakeholders involved</li>
+        <li><strong>Accountability as responsibility</strong> (not punishment)</li>
+        <li><strong>Repair as the goal</strong></li>
+      </ul>
+      <ul class="sl tl">
+        <li>Intellectual roots: Maori, Native American traditions; Mennonite and Quaker movements; feminist anti-violence organizing</li>
+        <li>Studies show: victims in restorative processes report higher satisfaction than traditional courts</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Four Restorative Practices</h3>
+  <div class="g2">
+    <div class="card">
+      <h4>Victim-Offender Mediation</h4>
+      <p>Most common practice. Facilitated dialogue between the person harmed and the person who caused harm. Discuss what happened, the impact, and what can repair the harm.</p>
+    </div>
+    <div class="card">
+      <h4>Family Group Conferencing</h4>
+      <p>Expands the circle to include family members, supporters, and community representatives. Originated in New Zealand's Maori communities.</p>
+    </div>
+    <div class="card">
+      <h4>Circle Processes</h4>
+      <p>Draws on indigenous peacemaking. Brings together victims, offenders, families, and community in structured dialogue emphasizing equality, respect, and collective decision-making.</p>
+    </div>
+    <div class="card">
+      <h4>Community Accountability Processes</h4>
+      <p>Alternatives to state intervention. Enable communities to respond to harm without relying on police, courts, or prisons. Developed within feminist and anti-violence movements.</p>
+    </div>
+  </div>
+
+  <h3>Transformative Justice</h3>
+  <div class="card rose">
+    <p>Emerging from feminist and anti-racist movements, transformative justice challenges BOTH retributive AND restorative frameworks for failing to address <strong>root causes of harm</strong>.</p>
+    <h4 style="margin-top:12px">Core Principles:</h4>
+    <ul class="sl rl">
+      <li><strong>Addressing root causes:</strong> "What conditions made this harm possible?" — racism, sexism, class oppression, colonialism</li>
+      <li><strong>Community-led responses:</strong> Led by those most affected, not state institutions</li>
+      <li><strong>Safety without punishment:</strong> Safety doesn't require incapacitation</li>
+      <li><strong>Healing and transformation:</strong> Repair individual harms AND transform the social structures that enable violence</li>
+    </ul>
+    <h4 style="margin-top:12px">Theoretical Roots:</h4>
+    <div class="chips">
+      <span class="chip r">Indigenous traditions</span>
+      <span class="chip r">Feminist thought</span>
+      <span class="chip r">Abolitionist thought</span>
+    </div>
+  </div>
+
+  <h3>Connections to Care Ethics</h3>
+  <div class="card gold">
+    <table class="ct2" style="margin:0">
+      <tr><th>Element</th><th>Care Ethics</th><th>Restorative Justice</th></tr>
+      <tr><td>Relationality</td><td>Centers relationships</td><td>Asks: how has harm affected relationships?</td></tr>
+      <tr><td>Responsiveness</td><td>Perceive and respond to needs</td><td>Responds to particular needs of concrete others</td></tr>
+      <tr><td>Vulnerability</td><td>Universal human condition</td><td>Central to the experience of harm</td></tr>
+      <tr><td>Healing</td><td>Care as attending to others</td><td>Repair harm and restore relationships</td></tr>
+      <tr><td>Emotion</td><td>Empathy and compassion are moral knowledge</td><td>Creates space for grief, anger, remorse, hope</td></tr>
+    </table>
+  </div>
+
+  <h3>Challenges and Critiques</h3>
+  <div class="g2">
+    <div class="card">
+      <h4>Power Imbalances</h4>
+      <p>In domestic violence, sexual assault cases — restorative processes may not adequately protect victims or may allow offenders to manipulate the process.</p>
+    </div>
+    <div class="card">
+      <h4>Systemic Co-optation</h4>
+      <p>As restorative justice is adopted by state systems, it can be distorted — using restorative rhetoric while operating on retributive assumptions.</p>
+    </div>
+    <div class="card">
+      <h4>Resource Intensity</h4>
+      <p>Requires trained facilitators, community infrastructure, time, and commitment — which may not exist in impoverished communities.</p>
+    </div>
+    <div class="card rose">
+      <h4>Limits of Repair</h4>
+      <p>Some harms (sexual violence, murder, torture) may leave wounds that cannot be healed, losses that cannot be restored.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     FLASHCARDS
+=================================================== -->
+<div id="t-flashcards" class="tabpanel">
+<div class="container">
+  <h2>🃏 Flashcards</h2>
+  <div class="fc-wrap">
+    <div class="fc-filter">
+      <span style="color:var(--muted);font-size:.85rem;align-self:center">Filter:</span>
+      <span class="chip active" onclick="fcFilter('all',this)">All</span>
+      <span class="chip g" onclick="fcFilter('u5',this)">Unit 5 — Virtue</span>
+      <span class="chip t" onclick="fcFilter('u6',this)">Unit 6 — Care</span>
+      <span class="chip p" onclick="fcFilter('u7',this)">Unit 7 — Justice</span>
+    </div>
+    <div class="fc-stats">
+      <div class="fc-stat"><div class="n" id="fct">0</div><div class="l">Total</div></div>
+      <div class="fc-stat"><div class="n" id="fck" style="color:var(--correct)">0</div><div class="l">Known ✓</div></div>
+      <div class="fc-stat"><div class="n" id="fcr" style="color:var(--wrong)">0</div><div class="l">Review ✗</div></div>
+      <div class="fc-stat"><div class="n" id="fcrem">0</div><div class="l">Left</div></div>
+    </div>
+    <div class="fc-prog"><div class="fc-pb" id="fcpb" style="width:0%"></div></div>
+    <div class="fc-ctr" id="fctr">Card 0 of 0</div>
+    <p class="fc-hint">👆 Click card to flip</p>
+    <div class="fc-card" id="fc-card" onclick="flipFC()">
+      <div class="fc-inner" id="fc-inner">
+        <div class="fc-front">
+          <div class="fcat" id="fc-cat">Category</div>
+          <div class="fterm" id="fc-term">Term</div>
+        </div>
+        <div class="fc-back">
+          <div class="fdef" id="fc-def">Definition</div>
+          <div class="fex" id="fc-ex"></div>
+        </div>
+      </div>
+    </div>
+    <div class="fc-ctrl">
+      <button class="btn btn-r" onclick="fcMark(false)">✗ Review</button>
+      <button class="btn btn-o" onclick="fcPrev()">← Prev</button>
+      <button class="btn btn-o" onclick="fcNext()">Next →</button>
+      <button class="btn btn-t" onclick="fcMark(true)">✓ Known</button>
+    </div>
+    <div style="text-align:center;margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <button class="btn btn-o" onclick="fcShuffle()">🔀 Shuffle</button>
+      <button class="btn btn-o" onclick="fcReset()">↺ Reset</button>
+      <button class="btn btn-o" onclick="fcReviewOnly()">📚 Review Mode</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     QUIZ
+=================================================== -->
+<div id="t-quiz" class="tabpanel">
+<div class="container">
+  <h2>📝 150-Item Quiz — Live Scoring</h2>
+  <div class="quiz-wrap">
+    <div id="qstart" class="qstart">
+      <h3>Ready to Test Your Knowledge?</h3>
+      <p style="color:var(--muted)">150 questions across all three units</p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0">
+        <button class="btn btn-o" onclick="setQMode('all',this)" style="border-color:var(--gold);color:var(--gold)">All 150 Questions</button>
+        <button class="btn btn-o" onclick="setQMode('u5',this)">Unit 5 — Virtue</button>
+        <button class="btn btn-o" onclick="setQMode('u6',this)">Unit 6 — Care</button>
+        <button class="btn btn-o" onclick="setQMode('u7',this)">Unit 7 — Justice</button>
+      </div>
+      <button class="btn btn-g" style="font-size:1.1rem;padding:12px 36px" onclick="startQuiz()">▶ Start Quiz</button>
+    </div>
+    <div id="qactive" style="display:none">
+      <div class="quiz-hdr">
+        <div class="qsbox"><div class="sn" id="qscore">0</div><div class="sl2">Score</div></div>
+        <div class="qprog-w">
+          <div class="qprog"><div class="qpb" id="qpb" style="width:0%"></div></div>
+          <div class="qnum" id="qnum">Question 1 of 150</div>
+        </div>
+        <div class="qsbox" style="border-color:var(--teal)"><div class="sn" id="qstreak" style="color:var(--teal)">0</div><div class="sl2">Streak 🔥</div></div>
+      </div>
+      <div class="qq-card">
+        <div class="qq-cat" id="qq-cat">Category</div>
+        <div class="qq-q" id="qq-q">Question</div>
+        <div class="qq-opts" id="qq-opts"></div>
+        <div class="qq-fb" id="qq-fb"></div>
+      </div>
+      <button class="btn btn-p qnxt" id="qnxt" onclick="nextQ()">Next Question →</button>
+    </div>
+    <div id="qresults" class="qres" style="display:none">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--gold2)">🎉 Quiz Complete!</h3>
+      <div class="fs" id="qfs">0/150</div>
+      <div id="qgrade" style="font-size:1.2rem;margin-bottom:18px"></div>
+      <div class="qsbd" id="qsbd"></div>
+      <button class="btn btn-g" style="margin:8px" onclick="resetQuiz()">↺ Try Again</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ===================================================
+     GAME
+=================================================== -->
+<div id="t-game" class="tabpanel">
+<div class="container">
+  <h2>🎮 Ethics Matching Game</h2>
+  <div class="game-wrap">
+    <div id="gstart" style="text-align:center;padding:36px">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--gold2);margin-bottom:14px">🧠 Ethics Matcher</h3>
+      <p style="color:var(--muted);margin-bottom:22px">Match concepts with their correct definitions/thinkers. Race against the clock!</p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:20px">
+        <button class="btn btn-o" onclick="startGame('virtue')">🏛️ Virtue Ethics</button>
+        <button class="btn btn-o" onclick="startGame('care')">🌿 Ethics of Care</button>
+        <button class="btn btn-o" onclick="startGame('justice')">⚖️ Justice</button>
+        <button class="btn btn-o" onclick="startGame('mixed')">🎲 Mixed (All)</button>
+      </div>
+      <button class="btn btn-g" style="font-size:1.1rem;padding:12px 36px" onclick="startGame('mixed')">▶ Start Game</button>
+    </div>
+    <div id="gplay" style="display:none">
+      <div class="gsbar">
+        <div class="gstat"><div class="gn" id="gscore">0</div><div class="gl">Score</div></div>
+        <div class="gstat"><div class="gn" id="gcombo" style="color:var(--gold2)">×1</div><div class="gl">Combo</div></div>
+        <div class="gstat"><div class="gn" id="gtime" style="color:var(--teal)">30</div><div class="gl">Seconds</div></div>
+        <div class="gstat"><div class="gn" id="gmatched">0</div><div class="gl">Matched</div></div>
+      </div>
+      <div class="timer-bar"><div class="timer-fill" id="gtimer" style="width:100%"></div></div>
+      <p style="text-align:center;color:var(--muted);font-size:.88rem;margin-bottom:12px">Click a term on the LEFT, then its match on the RIGHT.</p>
+      <div class="match-grid" id="mgrid">
+        <div class="match-col" id="mcol-left"></div>
+        <div class="match-col" id="mcol-right"></div>
+      </div>
+      <div style="text-align:center;margin-top:14px">
+        <button class="btn btn-o" onclick="skipRound()" style="font-size:.85rem">Skip Round</button>
+      </div>
+    </div>
+    <div id="gend" style="display:none;text-align:center;padding:36px">
+      <h3 style="font-family:'Playfair Display',serif;font-size:2rem;color:var(--gold2);margin-bottom:14px">⏱️ Time's Up!</h3>
+      <div style="font-family:'Playfair Display',serif;font-size:3.5rem;color:var(--gold2)" id="gfinalscore">0</div>
+      <div style="color:var(--muted);margin-bottom:22px">Final Score</div>
+      <div id="ghscore" style="color:var(--teal);margin-bottom:16px"></div>
+      <button class="btn btn-g" onclick="startGame(lastMode)" style="margin:8px">▶ Play Again</button>
+      <button class="btn btn-o" onclick="showGStart()" style="margin:8px">🏠 Choose Mode</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- NOTIF -->
+<div class="notif" id="notif"></div>
+
+<script>
+// ============================================================
+// TAB NAVIGATION
+// ============================================================
+function showTab(id) {
+  document.querySelectorAll('.tabpanel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tabbtn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  const tabs = ['t-flow','t-u5-human','t-u5-aristotle','t-u5-aquinas','t-u5-hume','t-u6-gilligan','t-u6-relational','t-u6-feminist','t-u7-foundations','t-u7-rawls','t-u7-restorative','t-flashcards','t-quiz','t-game'];
+  const idx = tabs.indexOf(id);
+  if(idx >= 0) document.querySelectorAll('.tabbtn')[idx].classList.add('active');
+  window.scrollTo(0, 0);
+}
+
+function toggleAcc(el) {
+  el.classList.toggle('open');
+  el.nextElementSibling.classList.toggle('open');
+}
+
+function showNotif(msg, ok) {
+  const n = document.getElementById('notif');
+  n.textContent = msg;
+  n.className = 'notif ' + (ok ? 'cn' : 'wn');
+  n.classList.add('show');
+  setTimeout(() => n.classList.remove('show'), 1700);
+}
+
+// ============================================================
+// FLASHCARD DATA
+// ============================================================
+const allFC = [
+  // UNIT 5 — VIRTUE
+  {cat:'u5', term:'Eudaimonia', def:'The ancient Greek concept of "flourishing" or "living well" — the highest good and ultimate aim of human existence according to Aristotle. Often loosely translated as happiness, but better understood as flourishing.'},
+  {cat:'u5', term:'Eudaimonism', def:'The thesis that a virtue may be defined as a character trait a human being needs for eudaimonia — to flourish or live well. The core thesis of virtue ethics.'},
+  {cat:'u5', term:'Essentialism', def:'The philosophical idea that things have an "essence" — a set of core characteristics that make them what they are. In human nature: virtues are the qualities that help us live according to our essential nature.'},
+  {cat:'u5', term:'Materialism', def:'The philosophical view that everything that exists is physical or material. Thoughts, emotions, and consciousness are products of brain activity. Virtues are learned behaviors developed through experience and social conditioning.', ex:'Example: Evolutionary perspective — cooperation and empathy help groups survive.'},
+  {cat:'u5', term:'Idealism', def:'The philosophical view that reality is fundamentally mental, spiritual, or idea-based rather than purely material. Virtues are expressions of universal moral truths and objective moral standards.'},
+  {cat:'u5', term:'Teleology (Aristotle)', def:'The view that all objects have a purpose (telos). An object is good when it properly achieves its telos. For humans, the telos is to reason — so the good life involves acting in accordance with reason.'},
+  {cat:'u5', term:'The Function Argument', def:'Aristotle\'s argument: (1) All objects have a telos; (2) An object is good when it secures its telos; (3) The telos of humans is to reason; (4) Therefore, the good for humans is acting in accordance with reason.'},
+  {cat:'u5', term:'Agent-Centered Theory', def:'Ethical theory that focuses primarily on people and their characters rather than singular actions. Aristotle\'s virtue ethics asks "How should I BE?" rather than "What should I do?"'},
+  {cat:'u5', term:'Character Disposition', def:'According to Aristotle, virtues are character dispositions or personality traits — stable tendencies to feel, think, and act in certain ways. Not just occasional good actions, but stable features of who you are.'},
+  {cat:'u5', term:'Theological Virtues (Aquinas)', def:'Faith, Hope, and Charity (Love) — the three virtues that orient humans toward God. Infused by God\'s grace. Faith perfects the Intellect; Hope and Charity perfect the Will.'},
+  {cat:'u5', term:'Cardinal Virtues (Aquinas)', def:'Prudence (practical wisdom), Justice, Fortitude (courage), and Temperance — the four virtues that shape how we live our orientation toward God in daily life. Acquired through practice and reason.'},
+  {cat:'u5', term:'Prudence (Aquinas)', def:'The virtue that enables us to discern the right action in a given situation. It perfects the faculty of Reason (practical intellect). Sometimes called the "charioteer" of the virtues.'},
+  {cat:'u5', term:'Fortitude (Aquinas)', def:'The virtue of courage — gives us strength to endure difficulties and face fear. It perfects the Will in relation to fear and pain.'},
+  {cat:'u5', term:'Temperance (Aquinas)', def:'The virtue that moderates our desires and pleasures. It perfects the Appetite (desires). Prevents excess in pleasures and desires.'},
+  {cat:'u5', term:'Benevolence (Hume)', def:'The natural human tendency to care for the happiness and well-being of others. A built-in inclination to do good. Hume considers it a core virtue because it promotes social happiness.'},
+  {cat:'u5', term:'Sympathy (Hume)', def:'Our ability to share and understand the feelings of others — to "feel with" them. Similar to modern empathy. Sympathy explains why we care about others and allows moral judgments to be shared socially.'},
+  {cat:'u5', term:'Hume\'s Moral Sentimentalism', def:'Hume\'s view that morality is grounded in feeling and sentiment, not pure reason. We approve of benevolence and disapprove of cruelty because of our natural moral sentiments, not because of rational deduction.'},
+
+  // UNIT 6 — CARE
+  {cat:'u6', term:'Kohlberg\'s Moral Development', def:'A stage-based model of how individuals progress in moral reasoning, grounded in the concept of justice. The highest stages involve universal, abstract principles of justice that require setting aside feelings and relationships.'},
+  {cat:'u6', term:'Gilligan\'s Critique', def:'Carol Gilligan argued that Kohlberg\'s model was gender-biased. Women appeared to reason at "lower" levels not because they were less developed, but because they were using a different moral orientation (care), not an inferior one.'},
+  {cat:'u6', term:'Ethic of Justice / Rights', def:'Moral orientation focused on competing rights, rules, and abstract principles. Central question: "What is just?" Rooted in Hobbes, Locke, Rousseau, Kant, and utilitarians. Strength: criticizes unjust laws; Limitation: risks abstracting away from concrete persons.'},
+  {cat:'u6', term:'Ethic of Care', def:'Moral orientation focused on relationships, responsibility, and responsiveness. Central question: "How can I respond with care?" Emerged from Gilligan\'s research on women\'s moral reasoning. Strength: recognizes moral significance of emotion and relationships.'},
+  {cat:'u6', term:'Generalized Other (Benhabib)', def:'The perspective that dominates justice-oriented ethics — viewing others as rational, autonomous beings essentially like ourselves. Abstract; ignores specific history and relationships.'},
+  {cat:'u6', term:'Concrete Other (Benhabib)', def:'The perspective of care ethics — viewing others as specific individuals with unique biographies, particular emotional constitutions, concrete needs and desires, and webs of relationships that define their identity.'},
+  {cat:'u6', term:'Relational Self', def:'Care ethics\' model of the person — humans are not born as independent agents but as dependent infants requiring care. Our identity, values, and autonomy develop through relationships, not in isolation.'},
+  {cat:'u6', term:'Relational Autonomy', def:'The capacity to govern oneself — to make choices reflecting one\'s values and pursue one\'s goals — not in isolation but within relationships. Our autonomy is shaped by and exercised through relationships.'},
+  {cat:'u6', term:'Responsiveness (Care Ethics)', def:'The ability to perceive and be moved by the needs of another person. More than mere observation — requires a moral perception attuned to subtle signals of suffering, vulnerability, and need. The foundation of care ethics.'},
+  {cat:'u6', term:'Emotional Sensitivity (Care Ethics)', def:'In traditional ethics, emotions are irrational. In care ethics, emotions like empathy, compassion, and love are essential forms of moral knowledge — not obstacles to reasoning but guides to it.'},
+  {cat:'u6', term:'Contextual / Narrative Thinking', def:'Moral reasoning that attends to the full story: history of relationships, how situations came to be, and what patterns have shaped people\'s lives. Moral situations require interpretation and wisdom, not just rule application.'},
+  {cat:'u6', term:'Joan Tronto on Care', def:'Care is "a kind of activity that includes everything we do to maintain, perpetuate, and repair our world so that we can live in it as well as possible." Encompasses direct care AND social policies and institutions enabling care.'},
+  {cat:'u6', term:'Virginia Held on Care', def:'Care ethics is a comprehensive moral theory — not merely an addendum to justice — with its own foundational values, conception of the person, and vision of the good society (2006).'},
+  {cat:'u6', term:'Patriarchy (Gilligan)', def:'A cultural logic operating through a gender binary and hierarchy — associating the masculine with public spheres (power, law, commerce) and the feminine with private spheres (home, family). Fundamentally incompatible with democracy.'},
+  {cat:'u6', term:'Moral Injury (Gilligan)', def:'A wound inflicted on the psyche by the demand to split off essential parts of oneself. For men: suppressing empathy and vulnerability. For women: loss of voice and internalizing an ethic equating goodness with selflessness.'},
+  {cat:'u6', term:'Reflective Equilibrium', def:'A method in ethics: working back and forth between general principles and particular moral judgments, revising both until achieving coherence. Used by Rawls; also related to Gilligan\'s approach to integrating justice and care.'},
+
+  // UNIT 7 — JUSTICE
+  {cat:'u7', term:'Justice (Etymology)', def:'Derives from Latin "justitia" (righteousness/equity), associated with Greek "dikaiosyne" — a central virtue in Plato\'s and Aristotle\'s ethics.'},
+  {cat:'u7', term:'Distributive Justice', def:'The fair allocation of benefits and burdens in society — who gets what (honors, wealth, opportunities). Aristotle distinguished this from corrective justice.'},
+  {cat:'u7', term:'Retributive Justice', def:'The fair administration of punishment. Wrongdoers deserve to suffer in proportion to the harm they caused. Kant is a leading retributivist: punishment is a matter of desert, not just social utility.'},
+  {cat:'u7', term:'Procedural Justice', def:'The fairness of the processes through which decisions are made. Requires: impartial processes, voice for those affected, decisions based on relevant reasons. Even just outcomes can be undermined by unfair procedures.'},
+  {cat:'u7', term:'Michael Walzer / Complex Equality', def:'Different goods should be distributed according to different principles (medical care by need, education by merit or need, political office by free election). No single distributive principle should govern all spheres.'},
+  {cat:'u7', term:'Rawls\' Original Position', def:'A hypothetical device: imagine choosing principles of justice without knowing your social position, abilities, conception of the good, or circumstances. Designed to model the conditions of fairness.'},
+  {cat:'u7', term:'Veil of Ignorance', def:'The mechanism securing impartiality in Rawls\' original position. Behind the veil, no one knows their class, talents, conception of the good, psychological propensities, society\'s circumstances, or their generation.'},
+  {cat:'u7', term:'Maximin Strategy', def:'Rawls argues rational persons behind the veil would maximize the minimum outcome — ensuring the worst possible position is as good as possible. This justifies protecting the least advantaged.'},
+  {cat:'u7', term:'Rawls\' Liberty Principle', def:'First Principle: Each person has an equal right to the most extensive total system of equal basic liberties compatible with a similar system for all. CANNOT be traded for economic gains — liberty has absolute priority.'},
+  {cat:'u7', term:'Rawls\' Difference Principle', def:'Second Principle: Social and economic inequalities are just only if they (a) are attached to positions open to all under fair equality of opportunity and (b) benefit the least advantaged members of society.'},
+  {cat:'u7', term:'Overlapping Consensus (Rawls)', def:'A conception of justice that citizens with different comprehensive doctrines (religious, secular, etc.) can endorse for different reasons — ensuring stability in a pluralistic society.'},
+  {cat:'u7', term:'Susan Moller Okin\'s Critique', def:'Rawls largely ignored the family as a site of justice. The family itself is a gendered institution producing inequalities that a theory of justice must address (1989).'},
+  {cat:'u7', term:'Capabilities Approach (Sen/Nussbaum)', def:'An alternative to Rawls that focuses not on resources (income, wealth) or subjective satisfaction (happiness) but on what people are actually able to DO and BE — their capabilities or real freedoms.'},
+  {cat:'u7', term:'Nussbaum\'s Central Capabilities', def:'Ten central capabilities necessary for a life worthy of human dignity: Life, Bodily Health, Bodily Integrity, Senses/Imagination/Thought, Emotions, Practical Reason, Affiliation, Other Species, Play, and Control over Environment.'},
+  {cat:'u7', term:'Libertarian View (Nozick)', def:'Inequalities are just if they arise from voluntary transactions and legitimate property acquisition. No independent standard of distributive justice — justice is about respecting property rights, not achieving particular outcomes.'},
+  {cat:'u7', term:'Egalitarian View (Cohen)', def:'Equality is the default; deviations require justification. Many inequalities are unjust because they do not reflect genuine choices individuals can be held responsible for.'},
+  {cat:'u7', term:'Sufficientarian View (Frankfurt)', def:'Primary concern is ensuring no one falls below a certain threshold of well-being. Once that threshold is met, inequalities above it are less morally problematic.'},
+  {cat:'u7', term:'Prioritarian View (Parfit)', def:'We should give greater weight to improving the condition of those who are worse off. Justifies some inequalities if they benefit the least advantaged — similar to but distinct from Rawls\' difference principle.'},
+  {cat:'u7', term:'Piketty\'s Inequality Thesis', def:'From "Capital in the Twenty-First Century" (2014): the rate of return on capital exceeds economic growth → wealth concentrates at the top. This is a structural feature requiring progressive taxation to counteract.'},
+  {cat:'u7', term:'Retributive Justice (Paradigm Features)', def:'(1) Crime = violation of law (offense against the state); (2) Focus on guilt and blame; (3) Punishment is a good in itself (proportionality). Criticized for mass incarceration, neglecting victims, and reproducing harm.'},
+  {cat:'u7', term:'Restorative Justice', def:'A process involving all stakeholders (those harmed, those who caused harm, community) to collectively identify harms, needs, and obligations in order to heal and repair. Howard Zehr is a key thinker. Asks: "What harm occurred?"'},
+  {cat:'u7', term:'Howard Zehr\'s Definition', def:'"A process to involve, to the extent possible, those who have a stake in a specific offense and to collectively identify and address harms, needs, and obligations, in order to heal and put things as right as possible."'},
+  {cat:'u7', term:'Victim-Offender Mediation', def:'The most common restorative justice practice. A facilitated dialogue between the person harmed and the person who caused harm to discuss what happened, the impact, and what can repair the harm.'},
+  {cat:'u7', term:'Family Group Conferencing', def:'Restorative practice originating in New Zealand\'s Maori communities. Expands the circle to include family members, supporters, and community representatives of both victim and offender.'},
+  {cat:'u7', term:'Circle Processes', def:'Restorative practice drawing on indigenous peacemaking traditions. Brings together victims, offenders, families, and community in structured dialogue emphasizing equality, respect, and collective decision-making.'},
+  {cat:'u7', term:'Transformative Justice', def:'Emerging from feminist and anti-racist movements, challenges both retributive and restorative frameworks for failing to address root causes of harm (racism, sexism, class oppression). Asks: "What conditions made this harm possible?"'},
+  {cat:'u7', term:'Abolitionism', def:'The view that prisons, policing, and other carceral institutions are fundamentally unjust and cannot be reformed — they must be abolished and replaced with alternative systems for responding to harm. Forms the political horizon for transformative justice.'},
+  {cat:'u7', term:'Perfect / Imperfect / Pure Procedural Justice', def:'Rawls\' three types: Perfect = clear criterion + procedure that achieves it (cake cutting). Imperfect = clear criterion + no reliable procedure (criminal trial). Pure = no independent criterion; outcome is just because the procedure was fair (gambling).'},
+];
+
+let fcCards = [...allFC], fcIdx = 0, fcKnown = new Set(), fcUnknown = new Set(), fcMode = 'all';
+
+function fcFilter(mode, el) {
+  fcMode = mode;
+  document.querySelectorAll('.fc-filter .chip').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+  fcCards = mode === 'all' ? [...allFC] : allFC.filter(c => c.cat === mode);
+  fcIdx = 0; fcKnown.clear(); fcUnknown.clear();
+  fcUpdate();
+}
+
+function fcUpdate() {
+  const card = fcCards[fcIdx];
+  if(!card) return;
+  document.getElementById('fc-card').classList.remove('flipped');
+  document.getElementById('fc-cat').textContent = ({u5:'🏛️ Unit 5 — Virtue Ethics', u6:'🌿 Unit 6 — Ethics of Care', u7:'⚖️ Unit 7 — Justice'})[card.cat];
+  document.getElementById('fc-term').textContent = card.term;
+  document.getElementById('fc-def').textContent = card.def;
+  document.getElementById('fc-ex').textContent = card.ex || '';
+  const total = fcCards.length;
+  document.getElementById('fct').textContent = total;
+  document.getElementById('fck').textContent = fcKnown.size;
+  document.getElementById('fcr').textContent = fcUnknown.size;
+  document.getElementById('fcrem').textContent = total - fcKnown.size - fcUnknown.size;
+  document.getElementById('fctr').textContent = `Card ${fcIdx+1} of ${total}`;
+  document.getElementById('fcpb').style.width = ((fcIdx+1)/total*100) + '%';
+}
+
+function flipFC() { document.getElementById('fc-card').classList.toggle('flipped'); }
+function fcNext() { if(fcIdx < fcCards.length-1) { fcIdx++; fcUpdate(); } }
+function fcPrev() { if(fcIdx > 0) { fcIdx--; fcUpdate(); } }
+function fcMark(known) {
+  const card = fcCards[fcIdx];
+  if(known) { fcKnown.add(card.term); fcUnknown.delete(card.term); }
+  else { fcUnknown.add(card.term); fcKnown.delete(card.term); }
+  fcNext(); fcUpdate();
+}
+function fcShuffle() {
+  for(let i = fcCards.length-1; i>0; i--) {
+    const j = Math.floor(Math.random()*(i+1));
+    [fcCards[i], fcCards[j]] = [fcCards[j], fcCards[i]];
+  }
+  fcIdx = 0; fcUpdate();
+}
+function fcReset() { fcIdx = 0; fcKnown.clear(); fcUnknown.clear(); fcCards = fcMode === 'all' ? [...allFC] : allFC.filter(c => c.cat === fcMode); fcUpdate(); }
+function fcReviewOnly() {
+  if(fcUnknown.size === 0) { showNotif('No cards marked for review yet!', false); return; }
+  fcCards = allFC.filter(c => fcUnknown.has(c.term));
+  fcIdx = 0; fcUpdate();
+}
+fcUpdate();
+
+// ============================================================
+// QUIZ DATA — 150 QUESTIONS
+// ============================================================
+const QD = [
+  // UNIT 5 — HUMAN NATURE (1-15)
+  {cat:'U5: Human Nature',q:'What is eudaimonism?',opts:['The thesis that virtue is defined as a character trait needed for eudaimonia (flourishing)','The belief that pleasure is the highest good','The theory that only God can define virtue','A materialist account of human psychology'],a:0},
+  {cat:'U5: Human Nature',q:'What does essentialism claim about human nature?',opts:['Humans are purely biological organisms','Humans have an essence — core characteristics that make them what they are','Reality is fundamentally mental','There is no fixed human blueprint'],a:1},
+  {cat:'U5: Human Nature',q:'According to materialist philosophy, virtues are best understood as:',opts:['Gifts from God','Fulfillments of our essential nature','Learned behaviors developed through experience and social conditioning','Expressions of universal moral truths'],a:2},
+  {cat:'U5: Human Nature',q:'The idealist view of virtues holds that:',opts:['Virtues are products of brain activity','Virtues are purely social behaviors','Virtues are expressions of universal moral truths grounded in higher realities','Virtues depend entirely on culture'],a:2},
+  {cat:'U5: Human Nature',q:'Essentialism and Aquinas agree that:',opts:['God does not exist','Virtues fulfill our human essence or nature','Virtues are learned social behaviors','There are no universal moral standards'],a:1},
+  {cat:'U5: Human Nature',q:'The materialist evolutionary perspective links virtues like cooperation and empathy to:',opts:['Divine commands','Group survival and social bonding','Pure rational deduction','Essential spiritual properties'],a:1},
+  {cat:'U5: Human Nature',q:'According to idealism, what kind of standards of goodness exist?',opts:['No standards — relative to culture','Only biological standards','Objective and universal standards','Standards set by political authority'],a:2},
+  {cat:'U5: Human Nature',q:'What is the "good life" according to essentialism?',opts:['A life of maximum pleasure','A life lived in alignment with our human essence','A life of rational calculation','A life free from suffering'],a:1},
+  {cat:'U5: Human Nature',q:'Aquinas expanded Aristotle\'s essentialism by adding:',opts:['A materialist evolutionary framework','A Christian theological perspective','An idealist theory of forms','A Humean sentiment-based account'],a:1},
+  {cat:'U5: Human Nature',q:'Which view argues there is "no single blueprint of what a human should be"?',opts:['Essentialism','Idealism','Aquinas\' theology','Materialism'],a:3},
+  {cat:'U5: Human Nature',q:'Moral development as "inner transformation" of the soul is associated with:',opts:['Materialism','Essentialism','Idealism','Humean sympathy'],a:2},
+  {cat:'U5: Human Nature',q:'The central question virtue ethics asks is:',opts:['"What should I do?"','"How should I be?"','"What are my rights?"','"What brings the most pleasure?"'],a:1},
+  {cat:'U5: Human Nature',q:'What does "eudaimonia" mean in its best translation?',opts:['Happiness','Pleasure','Flourishing','Contentment'],a:2},
+  {cat:'U5: Human Nature',q:'Which philosophical view best supports the claim that virtues can vary by culture and historical context?',opts:['Essentialism','Idealism','Materialism','Aquinas\' Theology'],a:2},
+  {cat:'U5: Human Nature',q:'The application of human nature theories to political dynasties in the Philippines asks whether leadership virtues are:',opts:['Fixed and hereditary (essentialist)','Socially learned (materialist)','Divinely ordained','All of the above perspectives are relevant'],a:3},
+
+  // UNIT 5 — ARISTOTLE (16-35)
+  {cat:'U5: Aristotle',q:'Aristotle was a:',opts:['Deontologist','Teleologist','Utilitarian','Social contract theorist'],a:1},
+  {cat:'U5: Aristotle',q:'What does "telos" mean?',opts:['Happiness','Law','Purpose or function','Spirit'],a:2},
+  {cat:'U5: Aristotle',q:'According to Aristotle\'s Function Argument, the telos of a human being is:',opts:['To feel pleasure','To worship God','To reason','To survive'],a:2},
+  {cat:'U5: Aristotle',q:'Aristotle concludes that the good for a human being is:',opts:['Maximizing pleasure','Obeying divine law','Acting in accordance with reason','Satisfying biological needs'],a:2},
+  {cat:'U5: Aristotle',q:'In the pianist example, Naomi is flourishing as a pianist when she:',opts:['Plays simple songs that make her happy','Practices scales every day','Plays complex Chopin-Godowsky Études — fulfilling her function as a pianist','Teaches others to play'],a:2},
+  {cat:'U5: Aristotle',q:'A life is "eudaimon" when it involves:',opts:['Maximum pleasure and comfort','The active exercise of the mind in conformity with virtue','Obeying all laws','Satisfying all desires'],a:1},
+  {cat:'U5: Aristotle',q:'Aristotle defines virtues as:',opts:['Divine gifts','Character dispositions or personality traits','Natural biological instincts','Rules imposed by society'],a:1},
+  {cat:'U5: Aristotle',q:'Aristotelian virtue ethics is called "agent-centered" because it focuses on:',opts:['What actions maximize happiness','What rules should be followed','People and their characters rather than singular actions','What God commands'],a:2},
+  {cat:'U5: Aristotle',q:'For Aristotle, morality is primarily concerned with:',opts:['"What should I do?"','"What are my rights?"','"How should I be?"','"What maximizes utility?"'],a:2},
+  {cat:'U5: Aristotle',q:'Aristotle\'s Function Argument begins with what premise?',opts:['All humans are equal','All objects have a telos (purpose/function)','God created humans for a specific purpose','Reason is the only guide to morality'],a:1},
+  {cat:'U5: Aristotle',q:'The term "teleological" as applied to Aristotle refers to:',opts:['His ethical consequentialism','His belief that actions are right based on consequences','His view that everything has a function and purpose','His theory of divine command'],a:2},
+  {cat:'U5: Aristotle',q:'According to Aristotle, virtues must be developed through:',opts:['Divine grace','Pure rational deduction','Habit and practice','Biological instinct'],a:2},
+  {cat:'U5: Aristotle',q:'The "mean" (as in golden mean) in Aristotle\'s ethics refers to:',opts:['Having average abilities','The virtue lying between excess and deficiency','Being mediocre','The average between pleasure and pain'],a:1},
+  {cat:'U5: Aristotle',q:'Why is Aristotelian ethics not teleological in the same way as utilitarianism?',opts:['Aristotle cares about consequences','Aristotle focuses on character not just outcomes','Aristotle ignores pleasure entirely','Aristotle is a social contract theorist'],a:1},
+  {cat:'U5: Aristotle',q:'The pianist example illustrates that flourishing requires:',opts:['Making yourself happy','Fulfilling your function at the highest level','Following social norms','Avoiding suffering'],a:1},
+  {cat:'U5: Aristotle',q:'Aristotle\'s ethics is described as emphasizing which question primarily?',opts:['"What is just?"','"What are my duties?"','"How should I be?"','"What maximizes pleasure?"'],a:2},
+  {cat:'U5: Aristotle',q:'Why is eudaimonia best translated as "flourishing" rather than "happiness"?',opts:['Happiness implies passivity; flourishing implies active realization of potential','They mean the same thing','Happiness involves pleasure; eudaimonia avoids pleasure','Aristotle explicitly rejected the word "happiness"'],a:0},
+  {cat:'U5: Aristotle',q:'What connects Aristotle\'s eudaimonia to virtue?',opts:['Virtue is commanded by God','Virtuous activity is the means by which humans realize their rational nature and flourish','Virtue is rewarded by society','Virtue prevents suffering'],a:1},
+  {cat:'U5: Aristotle',q:'The Function Argument\'s second premise states:',opts:['Humans are social animals','An object is good when it properly secures its telos','Reason is a gift from God','Virtue requires divine grace'],a:1},
+  {cat:'U5: Aristotle',q:'Aristotle says the active exercise of what is the key to a eudaimon life?',opts:['Prayer and worship','The body and physical fitness','The mind in conformity with perfect goodness or virtue','Social relationships and friendships'],a:2},
+
+  // UNIT 5 — AQUINAS & HUME (36-50)
+  {cat:'U5: Aquinas & Hume',q:'For Aquinas, what is the ultimate end (goal) of human life?',opts:['Maximum pleasure','Eudaimonia in the Aristotelian sense','Union with God','Political freedom'],a:2},
+  {cat:'U5: Aquinas & Hume',q:'The three Theological Virtues of Aquinas are:',opts:['Prudence, Justice, Fortitude','Faith, Hope, Charity','Wisdom, Courage, Moderation','Truth, Beauty, Goodness'],a:1},
+  {cat:'U5: Aquinas & Hume',q:'The four Cardinal Virtues of Aquinas are:',opts:['Faith, Hope, Charity, Wisdom','Prudence, Justice, Fortitude, Temperance','Courage, Honesty, Compassion, Justice','Truth, Justice, Mercy, Humility'],a:1},
+  {cat:'U5: Aquinas & Hume',q:'What faculty does Faith perfect, according to Aquinas?',opts:['Will','Appetite','Intellect','Body'],a:2},
+  {cat:'U5: Aquinas & Hume',q:'What faculty does Charity (Love) perfect, according to Aquinas?',opts:['Intellect','Will','Appetite','Reason'],a:1},
+  {cat:'U5: Aquinas & Hume',q:'What faculty does Temperance perfect?',opts:['Reason','Will','Intellect','Appetite/desires'],a:3},
+  {cat:'U5: Aquinas & Hume',q:'What faculty does Prudence (practical wisdom) perfect?',opts:['Appetite','Will','Reason / practical intellect','Faith'],a:2},
+  {cat:'U5: Aquinas & Hume',q:'The relationship between Theological and Cardinal Virtues in Aquinas is:',opts:['They are the same','Theological virtues orient us to God; Cardinal virtues shape how we live that orientation daily','Cardinal virtues are more important','They are from different traditions and cannot be combined'],a:1},
+  {cat:'U5: Aquinas & Hume',q:'How does Aquinas differ from Aristotle regarding virtues?',opts:['Aquinas rejects reason as a guide to virtue','Aquinas adds theological virtues (Faith, Hope, Charity) and the role of God\'s grace','Aquinas replaces all four cardinal virtues','Aquinas denies the importance of habit'],a:1},
+  {cat:'U5: Aquinas & Hume',q:'Aquinas states that virtues perfect our human nature at:',opts:['Only the spiritual level','Only the rational level','Every level — body, reason, and soul','Only the social level'],a:2},
+  {cat:'U5: Aquinas & Hume',q:'Hume grounds morality primarily in:',opts:['Pure reason and logic','Divine command','Feeling and sentiment (natural moral sentiments)','Social contract'],a:2},
+  {cat:'U5: Aquinas & Hume',q:'Benevolence, according to Hume, is:',opts:['A virtue acquired only through religious practice','The natural human tendency to care for the happiness and well-being of others','A rational calculation of the best outcome','A social contract obligation'],a:1},
+  {cat:'U5: Aquinas & Hume',q:'Sympathy, in Hume\'s moral theory, explains:',opts:['Why we follow rules','Why we believe in God','Why we care about others and how moral judgments are shared socially','Why reason is the foundation of ethics'],a:2},
+  {cat:'U5: Aquinas & Hume',q:'A person is morally good according to Hume if they:',opts:['Follow all laws','Consistently act with concern for others\' well-being','Reason correctly about duty','Obey God\'s commands'],a:1},
+  {cat:'U5: Aquinas & Hume',q:'Hume\'s sympathy anticipates which later ethical framework?',opts:['Social contract theory','Kantian deontology','Ethics of Care (Gilligan)','Utilitarianism'],a:2},
+
+  // UNIT 6 — GILLIGAN (51-70)
+  {cat:'U6: Gilligan',q:'Lawrence Kohlberg\'s theory of moral development was grounded in the concept of:',opts:['Care','Justice','Emotion','Relationships'],a:1},
+  {cat:'U6: Gilligan',q:'Gilligan argued that Kohlberg\'s model was:',opts:['Too focused on emotions','Gender-biased — reflecting masculine moral reasoning as the universal standard','Too focused on social relationships','Derived from non-Western traditions'],a:1},
+  {cat:'U6: Gilligan',q:'The "ethic of justice" central question is:',opts:['"How can I respond with care?"','"What is just? What are the rights and rules?"','"How can I avoid harm to relationships?"','"What are my duties to God?"'],a:1},
+  {cat:'U6: Gilligan',q:'The "ethic of care" central question is:',opts:['"What are my legal rights?"','"What punishment is deserved?"','"How can I respond with care? How can I avoid causing harm?"','"What maximizes utility?"'],a:2},
+  {cat:'U6: Gilligan',q:'What is a key strength of the ethic of justice?',opts:['Recognizes the significance of relationships','Provides a framework for criticizing unjust laws and demanding equal treatment','Emphasizes emotional sensitivity','Centers concrete others in moral reasoning'],a:1},
+  {cat:'U6: Gilligan',q:'What is a key limitation of the ethic of justice taken alone?',opts:['It focuses too much on rules','By abstracting from relationships, it risks losing sight of concrete human beings','It is too emotional','It ignores the importance of rights'],a:1},
+  {cat:'U6: Gilligan',q:'What is a key limitation of the ethic of care taken alone?',opts:['It is too focused on rules','By focusing on relationships, it risks losing critical distance to challenge unjust arrangements; may legitimize self-sacrifice','It ignores personal needs','It is too abstract'],a:1},
+  {cat:'U6: Gilligan',q:'Gilligan\'s crucial insight about the two moral orientations is:',opts:['Justice is superior to care','Care is superior to justice','They represent a duality of moral perspectives, not a hierarchy of development','One is for men, one is for women'],a:2},
+  {cat:'U6: Gilligan',q:'Gilligan was careful to avoid essentialism by noting that:',opts:['All women use the care orientation','All men use the justice orientation','Both orientations are available to people of any gender','Care ethics is exclusively feminine'],a:2},
+  {cat:'U6: Gilligan',q:'The ethic of justice traces its roots to:',opts:['Indigenous communities','Hobbes, Locke, Rousseau, Kant, and the utilitarian tradition','Buddhist philosophy','Feminist theory'],a:1},
+  {cat:'U6: Gilligan',q:'The ethic of care traces its origins to:',opts:['Ancient Greek philosophy','The Western legal tradition','The private spheres of family, friendship, and intimate relationships','Utilitarian philosophy'],a:2},
+  {cat:'U6: Gilligan',q:'Gilligan\'s research led her to conclude that women\'s moral reasoning was:',opts:['Inferior to men\'s','Superior to men\'s','Not inferior but DIFFERENT — using the care orientation','Identical to men\'s'],a:2},
+  {cat:'U6: Gilligan',q:'The Heinz dilemma was used by Kohlberg. The "ethic of justice" response focuses on:',opts:['The relationships involved','The competing rights — right to life vs. right to property','The emotional impact on family','The history of the relationship'],a:1},
+  {cat:'U6: Gilligan',q:'If we accept Gilligan\'s insight that morality encompasses both justice and care, we must:',opts:['Abandon the concept of rights','Abandon the concept of care','Fundamentally reconceive the nature of ethical life','Choose one orientation over the other'],a:2},
+  {cat:'U6: Gilligan',q:'Kohlberg built on whose earlier work on cognitive development?',opts:['Piaget','Freud','Kant','Dewey'],a:0},
+  {cat:'U6: Gilligan',q:'Traditional ethical theories (Kantian deontology, utilitarianism) assume moral reasoning requires:',opts:['Emotional sensitivity','Impartiality and detachment','Attention to relationships','Contextual judgment'],a:1},
+  {cat:'U6: Gilligan',q:'The distinction between the "generalized other" and "concrete other" was developed by:',opts:['Carol Gilligan','John Rawls','Seyla Benhabib','Virginia Held'],a:2},
+  {cat:'U6: Gilligan',q:'The "generalized other" perspective treats people as:',opts:['Specific individuals with unique biographies','Rational, autonomous beings essentially like ourselves','Dependent and vulnerable','Members of specific communities'],a:1},
+  {cat:'U6: Gilligan',q:'The "concrete other" perspective treats people as:',opts:['Abstract rights-bearers','Identical rational agents','Specific individuals with unique biography, emotional constitution, concrete needs','Social contract participants'],a:2},
+  {cat:'U6: Gilligan',q:'The application of Gilligan\'s critique to social media fake news policies would emphasize:',opts:['Only individual rights to free speech','Only censorship and punishment for spreading misinformation','Both universal principles AND who is being harmed/how relationships and communities are damaged','Neither — ethics has no role in social media policy'],a:2},
+
+  // UNIT 6 — RELATIONAL AUTONOMY & FEMINIST (71-85)
+  {cat:'U6: Relational & Feminist',q:'Relational autonomy reconceives autonomy as:',opts:['The capacity to act without relationships','The capacity to act within relationships — our autonomy develops through them','Complete independence from others','The ability to ignore others\' needs'],a:1},
+  {cat:'U6: Relational & Feminist',q:'In care ethics, emotional sensitivity is understood as:',opts:['An obstacle to moral reasoning','Irrational and unreliable','An essential form of moral knowledge','Relevant only in private life'],a:2},
+  {cat:'U6: Relational & Feminist',q:'Contextual and narrative thinking in care ethics means:',opts:['Applying universal rules to all situations equally','Attending to the full story — history, relationships, specific features — requiring interpretation and wisdom','Using logical deduction alone','Ignoring particular circumstances in favor of principles'],a:1},
+  {cat:'U6: Relational & Feminist',q:'Care ethics refuses the traditional dichotomy between:',opts:['God and nature','Justice and fairness','Reason and emotion','Public and private'],a:2},
+  {cat:'U6: Relational & Feminist',q:'Joan Tronto\'s definition of care includes:',opts:['Only direct personal caregiving','Everything we do to maintain, perpetuate, and repair our world — including policies and institutions enabling care','Only medical care','Only childcare and eldercare'],a:1},
+  {cat:'U6: Relational & Feminist',q:'Virginia Held (2006) argues that care ethics is:',opts:['A supplement to justice ethics','A comprehensive moral theory with its own values, conception of the person, and vision of society','Applicable only to private life','Inferior to justice-based theories'],a:1},
+  {cat:'U6: Relational & Feminist',q:'Patriarchy, according to Gilligan, is:',opts:['Exclusively about political power','A cultural logic operating through gender binary and hierarchy — fundamentally incompatible with democracy','A natural arrangement reflecting human biology','Beneficial for social order'],a:1},
+  {cat:'U6: Relational & Feminist',q:'The "moral injury" inflicted by patriarchy on men involves:',opts:['Granting them too much power','Requiring them to suppress empathy, vulnerability, and emotional connection','Denying them political rights','Forcing them into caring roles'],a:1},
+  {cat:'U6: Relational & Feminist',q:'The "moral injury" inflicted by patriarchy on women involves:',opts:['Granting them too much freedom','Loss of voice and internalizing an ethic equating goodness with selflessness — "psychologically incoherent"','Requiring them to compete in public spheres','Encouraging too much emotional expression'],a:1},
+  {cat:'U6: Relational & Feminist',q:'Gilligan\'s most provocative claim is that patriarchy is fundamentally incompatible with:',opts:['Economic growth','Democracy','Religion','Virtue ethics'],a:1},
+  {cat:'U6: Relational & Feminist',q:'The public/private split in patriarchy assigns care work to:',opts:['The public sphere — deemed important','The private sphere — deemed unimportant and unworthy of theory','Both equally','Neither — it is distributed fairly'],a:1},
+  {cat:'U6: Relational & Feminist',q:'Care ethics emerged from the feminist movements of the:',opts:['1940s and 1950s','1960s and 1970s','1980s and 1990s','Early 20th century'],a:1},
+  {cat:'U6: Relational & Feminist',q:'A "caring democracy" as envisioned by care ethics values:',opts:['Individual self-interest','Cooperation, connection, responsiveness, and mutual interdependence','Free market competition','Strong state authority'],a:1},
+  {cat:'U6: Relational & Feminist',q:'Which of the following best expresses the integration of reason and emotion in care ethics?',opts:['Reason eliminates emotion from moral decisions','Emotion is the only guide to morality','Reason and emotion work together — emotions like empathy are forms of moral knowledge','They operate in separate domains'],a:2},
+  {cat:'U6: Relational & Feminist',q:'Sharon\'s quote about moral decisions in Gilligan\'s research best illustrates:',opts:['Pure rational calculation','An ethic of abstract principle','Integrated attention — awareness of feelings, full context, and consequences','Strict rule-following'],a:2},
+
+  // UNIT 7 — JUSTICE FOUNDATIONS (86-110)
+  {cat:'U7: Justice Foundations',q:'The concept of justice derives from the Latin "justitia" meaning:',opts:['Rights','Righteousness or equity','Power','Order'],a:1},
+  {cat:'U7: Justice Foundations',q:'The Greek term for justice central to Plato and Aristotle is:',opts:['Eudaimonia','Arete','Dikaiosyne','Logos'],a:2},
+  {cat:'U7: Justice Foundations',q:'Distributive justice concerns:',opts:['The fair administration of punishment','The fairness of processes','The fair allocation of benefits and burdens in society','The limits of state authority'],a:2},
+  {cat:'U7: Justice Foundations',q:'Retributive justice concerns:',opts:['How wealth should be distributed','The fairness of voting procedures','The fair administration of punishment — proportional to the offense','How care should be provided'],a:2},
+  {cat:'U7: Justice Foundations',q:'Procedural justice concerns:',opts:['Who gets what resources','How much someone should be punished','The fairness of the processes through which decisions are made','Whether care is provided'],a:2},
+  {cat:'U7: Justice Foundations',q:'Kant\'s retributivist position holds that punishment is:',opts:['Justified only by its deterrent effect','A matter of desert — wrongdoers deserve to suffer proportionally','Justified only if it rehabilitates offenders','Unjustified in all cases'],a:1},
+  {cat:'U7: Justice Foundations',q:'The utilitarian justification for punishment holds that it is justified when it:',opts:['Satisfies victims\' desire for revenge','Is proportional to the crime','Prevents future crime, protects society, or rehabilitates offenders','Follows divine law'],a:2},
+  {cat:'U7: Justice Foundations',q:'Michael Walzer\'s "complex equality" argues that:',opts:['All goods should be distributed equally','Different goods should be distributed according to different principles','Economic equality is the only goal','Justice requires ignoring all social distinctions'],a:1},
+  {cat:'U7: Justice Foundations',q:'According to Virginia Held, care and justice are:',opts:['Completely opposed','Mutually dependent — a just society must also be a caring society','Irrelevant to each other','Care supersedes justice'],a:1},
+  {cat:'U7: Justice Foundations',q:'The Libertarian view (Nozick) holds that inequalities are just when:',opts:['They benefit the least advantaged','They arise from voluntary transactions and legitimate property acquisition','They are equal for all','They are approved by the majority'],a:1},
+  {cat:'U7: Justice Foundations',q:'The Egalitarian view (Cohen) holds that:',opts:['Any inequality is permissible','Equality is the default; deviations require justification','The wealthy deserve their wealth','Market outcomes are always just'],a:1},
+  {cat:'U7: Justice Foundations',q:'The Sufficientarian view (Frankfurt) holds that the primary concern is:',opts:['Achieving complete equality','Ensuring everyone can maximize their welfare','Ensuring no one falls below a certain threshold of well-being','Maximizing total utility'],a:2},
+  {cat:'U7: Justice Foundations',q:'The Prioritarian view (Parfit) argues we should:',opts:['Give equal weight to everyone\'s welfare','Give greater weight to improving the condition of those who are worse off','Focus only on the best-off members','Ignore distributive concerns'],a:1},
+  {cat:'U7: Justice Foundations',q:'The Scholarship Scenario in the material raises questions about which type of justice?',opts:['Retributive justice','Procedural justice','Distributive justice','Restorative justice'],a:2},
+  {cat:'U7: Justice Foundations',q:'The Vandalism Scenario (teenager vandalizing community center) raises questions about:',opts:['Distributive justice','Procedural justice','Retributive justice — what punishment is deserved?','Transformative justice only'],a:2},
+  {cat:'U7: Justice Foundations',q:'The Economic System Scenario (1% controlling 40% of wealth) primarily raises questions about:',opts:['Retributive justice','Procedural and distributive justice','Criminal justice only','Care ethics exclusively'],a:1},
+  {cat:'U7: Justice Foundations',q:'A feminist critique of traditional justice theories argues that they:',opts:['Are too focused on emotion','Were constructed from a masculine perspective neglecting care, relationship, and responsibility','Are too egalitarian','Ignore individual rights'],a:1},
+  {cat:'U7: Justice Foundations',q:'Aristotle distinguished between distributive justice and:',opts:['Retributive justice','Corrective justice','Procedural justice','Restorative justice'],a:1},
+  {cat:'U7: Justice Foundations',q:'Robert Dahl argued that democracy requires:',opts:['Strong centralized authority','Complete economic equality','A rough equality of resources — without it, the wealthy can dominate politics','No economic regulation'],a:2},
+  {cat:'U7: Justice Foundations',q:'Elizabeth Anderson\'s "relational inequalities" refers to inequalities in:',opts:['Income and wealth only','Standing, respect, and power — as important as distributive inequalities','Legal rights only','Educational access only'],a:1},
+  {cat:'U7: Justice Foundations',q:'Justice "without care" risks becoming:',opts:['Too emotional','Too permissive','Cold and detached — applying rules without attention to particular needs','Too focused on relationships'],a:2},
+  {cat:'U7: Justice Foundations',q:'Piketty\'s thesis from "Capital in the Twenty-First Century" is that:',opts:['Inequality naturally decreases over time','The rate of return on capital exceeds economic growth, so wealth concentrates at the top','Progressive taxation is harmful','Markets always correct inequality'],a:1},
+  {cat:'U7: Justice Foundations',q:'Thomas Piketty\'s proposed solution to structural inequality involves:',opts:['Abolishing markets','Privatizing all public goods','Progressive taxation and redistributive policies','Complete economic equality'],a:2},
+  {cat:'U7: Justice Foundations',q:'Which scenario illustrates "pure" procedural justice (Rawls)?',opts:['A criminal trial with a clear standard of guilt','Cutting a cake where the cutter takes the last piece','A fair gambling game — the outcome is just because the procedure was fair','A medical triage system by severity of need'],a:2},
+  {cat:'U7: Justice Foundations',q:'Which scenario illustrates "perfect" procedural justice (Rawls)?',opts:['A criminal trial','A fair lottery','A gambling game','A cake-cutting procedure where the cutter takes the last slice — incentivizing equal cuts'],a:3},
+
+  // UNIT 7 — RAWLS (111-130)
+  {cat:'U7: Rawls',q:'Rawls\'s "A Theory of Justice" was published in:',opts:['1961','1971','1981','1991'],a:1},
+  {cat:'U7: Rawls',q:'Rawls\' theory is described as the most influential work of political philosophy of the:',opts:['19th century','Early 20th century','Late 20th century','18th century'],a:2},
+  {cat:'U7: Rawls',q:'The original position is described as:',opts:['A historical moment in society\'s founding','A hypothetical device modeling conditions of fairness for choosing justice principles','A psychological state of pure reason','An actual historical social contract'],a:1},
+  {cat:'U7: Rawls',q:'Behind the veil of ignorance, individuals do NOT know their:',opts:['Only their social class','Only their natural abilities','Only their conception of the good','Social class, natural abilities, conception of the good, circumstances, generation, and more'],a:3},
+  {cat:'U7: Rawls',q:'The "maximin strategy" means:',opts:['Maximizing the average outcome','Maximizing the maximum outcome for the best-off','Maximizing the minimum outcome — ensuring the worst position is as good as possible','Minimizing all inequalities'],a:2},
+  {cat:'U7: Rawls',q:'Rawls\' First Principle (Liberty Principle) states that:',opts:['Economic inequalities are acceptable if they benefit everyone','Each person has an equal right to the most extensive total system of equal basic liberties for all','The least advantaged must benefit from all inequalities','Procedures must be fair regardless of outcomes'],a:1},
+  {cat:'U7: Rawls',q:'In Rawls\' two principles, the Liberty Principle has what priority?',opts:['It can be traded for economic gains','It comes second after the Difference Principle','It has absolute (lexical) priority — cannot be sacrificed for economic gains','It applies only in wealthy societies'],a:2},
+  {cat:'U7: Rawls',q:'The Difference Principle permits inequalities ONLY if:',opts:['They result from free market transactions','They benefit the most talented members','They benefit the least advantaged members of society','They arise from voluntary agreements'],a:2},
+  {cat:'U7: Rawls',q:'Rawls\' Second Principle also requires:',opts:['Complete economic equality','No inequalities at all','Fair equality of opportunity — positions open to all under conditions that neutralize social background effects','Maximum liberty for all'],a:2},
+  {cat:'U7: Rawls',q:'An "overlapping consensus" in Rawls refers to:',opts:['A majority voting system','A conception of justice that citizens with different comprehensive doctrines can endorse for different reasons','Agreement between the rich and poor','A contractual arrangement between social classes'],a:1},
+  {cat:'U7: Rawls',q:'Rawls\' justification method of "reflective equilibrium" involves:',opts:['Deducing principles from pure reason alone','Appealing to religious authority','Working back and forth between general principles and particular judgments until achieving coherence','Asking what the majority would choose'],a:2},
+  {cat:'U7: Rawls',q:'Susan Moller Okin\'s feminist critique of Rawls argued that he:',opts:['Was too egalitarian','Largely ignored the family as a site of justice — which itself produces gender inequalities','Focused too much on the family','Was not concerned with gender equality'],a:1},
+  {cat:'U7: Rawls',q:'The Capabilities Approach was developed by:',opts:['Rawls and Nozick','Amartya Sen and Martha Nussbaum','Gilligan and Held','Aristotle and Aquinas'],a:1},
+  {cat:'U7: Rawls',q:'The Capabilities Approach focuses on what people are actually able to:',opts:['Earn and consume','Do and be — their real freedoms and capabilities','Think and believe','Own and trade'],a:1},
+  {cat:'U7: Rawls',q:'Nussbaum\'s central capabilities include which of the following?',opts:['Property ownership and profit-making','Life, Bodily Health, Bodily Integrity, Emotions, Practical Reason, Play, and more','Only political rights','Only economic freedoms'],a:1},
+  {cat:'U7: Rawls',q:'Rawls sought to articulate justice principles acceptable to citizens in a society characterized by:',opts:['Complete moral agreement','Religious unity','Deep disagreement about the nature of the good life','Strong class hierarchy'],a:2},
+  {cat:'U7: Rawls',q:'The difference principle is described as Rawls\' most:',opts:['Uncontroversial contribution','Historically accepted idea','Distinctive and controversial contribution','Theologically grounded principle'],a:2},
+  {cat:'U7: Rawls',q:'The "two moral powers" Rawls identifies are:',opts:['Reason and emotion','The capacity for justice and the capacity for a conception of the good','Rights and duties','Liberty and equality'],a:1},
+  {cat:'U7: Rawls',q:'Nussbaum\'s capability of "Affiliation" means:',opts:['Political voting rights','Economic participation','Being able to live with and toward others, recognizing and showing concern for other human beings','Property ownership'],a:2},
+  {cat:'U7: Rawls',q:'Nussbaum\'s capability of "Play" means:',opts:['Political games','Economic games','Being able to laugh, play, and enjoy recreational activities','Competitive sports only'],a:2},
+
+  // UNIT 7 — RESTORATIVE & TRANSFORMATIVE (131-150)
+  {cat:'U7: Restorative Justice',q:'The dominant traditional paradigm for responding to wrongdoing has been:',opts:['Restorative justice','Transformative justice','Retributive justice','Procedural justice'],a:2},
+  {cat:'U7: Restorative Justice',q:'Howard Zehr is associated with:',opts:['The Capabilities Approach','Rawls\' difference principle','Restorative justice — "The Little Book of Restorative Justice"','Transformative justice'],a:2},
+  {cat:'U7: Restorative Justice',q:'The central focus of restorative justice (vs. retributive) is:',opts:['"What law was broken?"','"Who is guilty?"','"What harm occurred and how can it be repaired?"','"What punishment does the offender deserve?"'],a:2},
+  {cat:'U7: Restorative Justice',q:'Retributive justice conceives of crime primarily as:',opts:['A violation of community relationships','A personal disagreement','A violation of law — an offense against the state','A failure of individual character'],a:2},
+  {cat:'U7: Restorative Justice',q:'A key criticism of retributive justice is that it:',opts:['Focuses too much on victims','Has produced mass incarceration disproportionately targeting communities of color and the poor','Is too lenient on offenders','Emphasizes rehabilitation'],a:1},
+  {cat:'U7: Restorative Justice',q:'Restorative justice intellectual roots include:',opts:['Only modern Western legal theory','Maori and Native American traditions, Mennonite and Quaker movements, feminist anti-violence organizing','Only academic philosophy','Social contract theory exclusively'],a:1},
+  {cat:'U7: Restorative Justice',q:'Family Group Conferencing originated in:',opts:['The United States federal court system','New Zealand\'s Maori communities','European medieval traditions','South African Truth and Reconciliation process'],a:1},
+  {cat:'U7: Restorative Justice',q:'Victim-Offender Mediation is:',opts:['A court-imposed sentence','The most common restorative justice practice — a facilitated dialogue between person harmed and person who caused harm','A form of community incarceration','A type of transformative justice circle'],a:1},
+  {cat:'U7: Restorative Justice',q:'A key limitation of restorative justice is:',opts:['It focuses too much on punishment','It may not adequately address power imbalances in cases involving domestic violence or sexual assault','It ignores victims entirely','It requires state control to function'],a:1},
+  {cat:'U7: Restorative Justice',q:'Transformative justice emerged from:',opts:['Conservative legal traditions','Feminist and anti-racist movements','Rawlsian political philosophy','Ancient indigenous traditions only'],a:1},
+  {cat:'U7: Restorative Justice',q:'The core question of transformative justice is:',opts:['"What law was broken?"','"What harm occurred?"','"What conditions made this harm possible? (systemic causes)"','"What punishment is deserved?"'],a:2},
+  {cat:'U7: Restorative Justice',q:'Abolitionism, as a foundation of transformative justice, argues that:',opts:['Prisons should be reformed and made more humane','Prisons and policing are fundamentally unjust and must be abolished','The state should control all justice processes','More incarceration leads to less crime'],a:1},
+  {cat:'U7: Restorative Justice',q:'The principle that "safety does not require punishment" is central to:',opts:['Retributive justice','Rawlsian justice','Transformative justice','Procedural justice'],a:2},
+  {cat:'U7: Restorative Justice',q:'What restorative justice practice draws on indigenous peacemaking, bringing together all parties in dialogue emphasizing equality and collective decision-making?',opts:['Victim-Offender Mediation','Family Group Conferencing','Circle Processes','Community Accountability Panels'],a:2},
+  {cat:'U7: Restorative Justice',q:'The connection between care ethics and restorative justice is that both:',opts:['Reject the importance of emotion','Center abstract principles and rights','Center relationships, responsiveness, vulnerability, healing, and the significance of emotions','Emphasize proportional punishment'],a:2},
+  {cat:'U7: Restorative Justice',q:'"Systemic co-optation" as a challenge to restorative justice means:',opts:['Restorative justice is too expensive','Restorative justice has been adopted by state systems in ways that distort it — using restorative rhetoric while operating on retributive assumptions','There is not enough academic support for restorative justice','Restorative justice ignores cultural differences'],a:1},
+  {cat:'U7: Restorative Justice',q:'The "philosophical problem of desert" in retributive justice is:',opts:['It is too expensive','The concept of desert is deeply contested — how do we determine what punishment someone deserves?','Retributive justice is accepted by everyone','Desert is easy to calculate objectively'],a:1},
+  {cat:'U7: Restorative Justice',q:'Studies of restorative justice programs consistently show that:',opts:['Offenders refuse to participate','Victims report lower satisfaction than in traditional courts','Victims who participate report higher satisfaction than those going through traditional courts','Communities oppose restorative justice'],a:2},
+  {cat:'U7: Restorative Justice',q:'The "limits of repair" as a challenge to restorative/transformative justice refers to:',opts:['Financial limitations of restorative programs','Some harms (murder, sexual violence, torture) may leave wounds that cannot fully be healed or losses that cannot be restored','Communities lack the capacity for restorative processes','Restorative justice is legally prohibited'],a:1},
+  {cat:'U7: Restorative Justice',q:'Restorative and transformative justice, read through care ethics, offer a vision of justice that:',opts:['Returns to retributive foundations','Responds to harm with more harm','Does not respond to harm with more harm — centers relationships, healing, and transformation of unjust systems','Ignores victims\' needs'],a:2},
+];
+
+let qMode = 'all', qActive = [], qIdx = 0, qScore = 0, qStreak = 0, qCatScores = {}, qAnswered = false;
+
+function setQMode(mode, el) {
+  qMode = mode;
+  document.querySelectorAll('#qstart .btn-o').forEach(b => { b.style.borderColor=''; b.style.color=''; });
+  el.style.borderColor = 'var(--gold)'; el.style.color = 'var(--gold)';
+}
+
+function startQuiz() {
+  const filtered = qMode === 'all' ? QD :
+    qMode === 'u5' ? QD.filter(q => q.cat.startsWith('U5')) :
+    qMode === 'u6' ? QD.filter(q => q.cat.startsWith('U6')) :
+    QD.filter(q => q.cat.startsWith('U7'));
+  qActive = [...filtered].sort(() => Math.random() - .5);
+  qIdx = 0; qScore = 0; qStreak = 0; qCatScores = {}; qAnswered = false;
+  document.getElementById('qstart').style.display = 'none';
+  document.getElementById('qactive').style.display = 'block';
+  document.getElementById('qresults').style.display = 'none';
+  renderQ();
+}
+
+function renderQ() {
+  if(qIdx >= qActive.length) { showResults(); return; }
+  const q = qActive[qIdx]; qAnswered = false;
+  document.getElementById('qq-cat').textContent = q.cat;
+  document.getElementById('qq-q').textContent = q.q;
+  document.getElementById('qnum').textContent = `Question ${qIdx+1} of ${qActive.length}`;
+  document.getElementById('qpb').style.width = (qIdx/qActive.length*100) + '%';
+  document.getElementById('qscore').textContent = qScore;
+  document.getElementById('qstreak').textContent = qStreak;
+  const opts = document.getElementById('qq-opts');
+  opts.innerHTML = '';
+  q.opts.forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'qq-opt';
+    btn.textContent = `${['A','B','C','D'][i]}. ${opt}`;
+    btn.onclick = () => selectA(i, q.a, btn, q);
+    opts.appendChild(btn);
+  });
+  document.getElementById('qq-fb').className = 'qq-fb';
+  document.getElementById('qq-fb').innerHTML = '';
+  document.getElementById('qnxt').classList.remove('show');
+}
+
+function selectA(chosen, correct, btn, q) {
+  if(qAnswered) return; qAnswered = true;
+  document.querySelectorAll('.qq-opt').forEach((b, i) => {
+    b.disabled = true;
+    if(i === correct) b.classList.add('correct');
+    if(i === chosen && chosen !== correct) b.classList.add('wrong');
+  });
+  const fb = document.getElementById('qq-fb');
+  if(chosen === correct) {
+    qScore++; qStreak++;
+    fb.className = 'qq-fb cfb show';
+    fb.innerHTML = `✓ Correct!${qStreak > 1 ? ' 🔥 ' + qStreak + ' streak!' : ''}`;
+    showNotif('✓ Correct!', true);
+    if(!qCatScores[q.cat]) qCatScores[q.cat] = {r:0, t:0};
+    qCatScores[q.cat].r++;
+  } else {
+    qStreak = 0;
+    fb.className = 'qq-fb wfb show';
+    fb.innerHTML = `✗ Incorrect. Correct: <strong>${q.opts[correct]}</strong>`;
+    showNotif('✗ Wrong', false);
+  }
+  if(!qCatScores[q.cat]) qCatScores[q.cat] = {r:0, t:0};
+  qCatScores[q.cat].t++;
+  document.getElementById('qscore').textContent = qScore;
+  document.getElementById('qstreak').textContent = qStreak;
+  document.getElementById('qnxt').classList.add('show');
+}
+
+function nextQ() { qIdx++; renderQ(); }
+
+function showResults() {
+  document.getElementById('qactive').style.display = 'none';
+  document.getElementById('qresults').style.display = 'block';
+  const pct = Math.round(qScore/qActive.length*100);
+  document.getElementById('qfs').textContent = `${qScore}/${qActive.length}`;
+  const grade = pct>=90?'🏆 Outstanding! Excellent mastery!':pct>=80?'🥈 Great job!':pct>=70?'🥉 Good effort — review weak areas':pct>=60?'📚 Fair — more study needed!':'💪 Keep going! Review all topics.';
+  document.getElementById('qgrade').innerHTML = `<span style="color:${pct>=70?'var(--correct)':'var(--wrong)'}">${grade}</span><br><span style="color:var(--muted)">${pct}%</span>`;
+  const bd = document.getElementById('qsbd');
+  bd.innerHTML = '';
+  Object.entries(qCatScores).forEach(([cat, sc]) => {
+    const p = sc.t > 0 ? Math.round(sc.r/sc.t*100) : 0;
+    const div = document.createElement('div');
+    div.className = 'qsbi';
+    div.innerHTML = `<div class="cs" style="color:${p>=70?'var(--correct)':'var(--wrong)'}">${sc.r}/${sc.t}</div><div class="cn">${cat.replace('U5: ','').replace('U6: ','').replace('U7: ','')}</div>`;
+    bd.appendChild(div);
+  });
+}
+
+function resetQuiz() {
+  document.getElementById('qstart').style.display = 'block';
+  document.getElementById('qactive').style.display = 'none';
+  document.getElementById('qresults').style.display = 'none';
+}
+
+// ============================================================
+// MATCHING GAME
+// ============================================================
+const gameSets = {
+  virtue: [
+    {t:'Eudaimonia',d:'Flourishing — Aristotle\'s ultimate human good'},
+    {t:'Telos',d:'Purpose or function of a thing'},
+    {t:'Benevolence',d:'Hume\'s natural tendency to care for others'},
+    {t:'Prudence',d:'Aquinas\' virtue of discerning the right action'},
+    {t:'Theological Virtues',d:'Faith, Hope, Charity (Aquinas)'},
+    {t:'Cardinal Virtues',d:'Prudence, Justice, Fortitude, Temperance'},
+    {t:'Essentialism',d:'Things have a fixed essence — virtues fulfill it'},
+    {t:'Materialism',d:'Virtues are learned behaviors, not fixed traits'},
+    {t:'Sympathy (Hume)',d:'Ability to "feel with" others — like empathy'},
+    {t:'Agent-centered',d:'Ethics asks "How should I BE?" not "What to do?"'},
+  ],
+  care: [
+    {t:'Carol Gilligan',d:'Feminist critic of Kohlberg\'s model'},
+    {t:'Ethic of Care',d:'"How can I respond with care?"'},
+    {t:'Ethic of Justice',d:'"What is just? What are the rights?"'},
+    {t:'Concrete Other',d:'Viewing others as specific individuals with unique needs'},
+    {t:'Relational Autonomy',d:'Autonomy developed within relationships, not isolation'},
+    {t:'Joan Tronto',d:'Defined care as maintaining/repairing our world'},
+    {t:'Patriarchy',d:'Cultural logic incompatible with democracy (Gilligan)'},
+    {t:'Moral Injury',d:'Psychic wound from suppressing parts of oneself'},
+    {t:'Kohlberg',d:'Stage model of moral development (justice-based)'},
+    {t:'Seyla Benhabib',d:'Developed Generalized vs. Concrete Other distinction'},
+  ],
+  justice: [
+    {t:'John Rawls',d:'"A Theory of Justice" — most influential 20th c. work'},
+    {t:'Veil of Ignorance',d:'Don\'t know your social position when choosing principles'},
+    {t:'Difference Principle',d:'Inequalities OK only if they benefit the least advantaged'},
+    {t:'Distributive Justice',d:'Fair allocation of goods and burdens'},
+    {t:'Retributive Justice',d:'Punishment proportional to the offense'},
+    {t:'Procedural Justice',d:'Fairness of processes, not just outcomes'},
+    {t:'Howard Zehr',d:'Key thinker in restorative justice'},
+    {t:'Transformative Justice',d:'Addresses root causes — feminist/abolitionist'},
+    {t:'Capabilities Approach',d:'Focus on what people can actually DO and BE (Sen/Nussbaum)'},
+    {t:'Maximin Strategy',d:'Maximize the minimum — protect the worst-off'},
+  ],
+  mixed: [
+    {t:'Eudaimonia',d:'Aristotle\'s flourishing — active exercise of the mind with virtue'},
+    {t:'Veil of Ignorance',d:'Rawls\' device — choose justice without knowing your position'},
+    {t:'Moral Injury',d:'Psychic wound from splitting off parts of oneself (Gilligan)'},
+    {t:'Difference Principle',d:'Inequalities must benefit the least advantaged'},
+    {t:'Sympathy (Hume)',d:'Natural capacity to "feel with" others'},
+    {t:'Ethic of Care',d:'"How can I respond with care to those I\'m connected to?"'},
+    {t:'Transformative Justice',d:'Addresses root causes of harm — racism, sexism, class'},
+    {t:'Theological Virtues',d:'Faith, Hope, Charity (Aquinas) — orient us to God'},
+    {t:'Relational Autonomy',d:'Autonomy shaped and exercised within relationships'},
+    {t:'Howard Zehr',d:'"The Little Book of Restorative Justice"'},
+  ]
+};
+
+let gScore = 0, gCombo = 1, gTime = 30, gTimer = null, gMatched = 0, gSelected = null, gHighScore = 0, lastMode = 'mixed';
+let gItems = [], gLeftSel = null;
+
+function startGame(mode) {
+  lastMode = mode;
+  gScore = 0; gCombo = 1; gTime = 30; gMatched = 0; gSelected = null; gLeftSel = null;
+  document.getElementById('gscore').textContent = '0';
+  document.getElementById('gcombo').textContent = '×1';
+  document.getElementById('gtime').textContent = '30';
+  document.getElementById('gmatched').textContent = '0';
+  document.getElementById('gtimer').style.width = '100%';
+  document.getElementById('gtimer').className = 'timer-fill';
+  document.getElementById('gstart').style.display = 'none';
+  document.getElementById('gend').style.display = 'none';
+  document.getElementById('gplay').style.display = 'block';
+  loadGameRound(mode);
+  if(gTimer) clearInterval(gTimer);
+  gTimer = setInterval(() => {
+    gTime--;
+    document.getElementById('gtime').textContent = gTime;
+    const pct = (gTime/30)*100;
+    document.getElementById('gtimer').style.width = pct + '%';
+    if(gTime <= 15) document.getElementById('gtimer').className = 'timer-fill warn';
+    if(gTime <= 8) document.getElementById('gtimer').className = 'timer-fill danger';
+    if(gTime <= 0) { clearInterval(gTimer); endGame(); }
+  }, 1000);
+}
+
+function loadGameRound(mode) {
+  const set = gameSets[mode || lastMode];
+  const shuffled = [...set].sort(() => Math.random() - .5).slice(0, 6);
+  gItems = shuffled;
+  const leftCol = document.getElementById('mcol-left');
+  const rightCol = document.getElementById('mcol-right');
+  leftCol.innerHTML = ''; rightCol.innerHTML = '';
+  gLeftSel = null;
+  const rightShuffled = [...shuffled].sort(() => Math.random() - .5);
+  shuffled.forEach((item, i) => {
+    const li = document.createElement('div');
+    li.className = 'match-item';
+    li.textContent = item.t;
+    li.dataset.idx = i;
+    li.onclick = () => selectLeft(li, i);
+    leftCol.appendChild(li);
+  });
+  rightShuffled.forEach((item) => {
+    const ri = document.createElement('div');
+    ri.className = 'match-item';
+    ri.textContent = item.d;
+    ri.dataset.term = item.t;
+    ri.onclick = () => selectRight(ri);
+    rightCol.appendChild(ri);
+  });
+}
+
+function selectLeft(el, idx) {
+  if(el.classList.contains('correct') || el.classList.contains('disabled')) return;
+  document.querySelectorAll('#mcol-left .match-item').forEach(i => { if(!i.classList.contains('correct')) i.classList.remove('selected'); });
+  el.classList.add('selected');
+  gLeftSel = {el, idx};
+}
+
+function selectRight(el) {
+  if(!gLeftSel || el.classList.contains('correct') || el.classList.contains('disabled')) return;
+  const leftItem = gItems[gLeftSel.idx];
+  if(el.dataset.term === leftItem.t) {
+    // Correct
+    gLeftSel.el.classList.remove('selected');
+    gLeftSel.el.classList.add('correct');
+    el.classList.add('correct');
+    gMatched++;
+    const pts = 10 * gCombo;
+    gScore += pts;
+    gCombo = Math.min(gCombo + 1, 5);
+    document.getElementById('gscore').textContent = gScore;
+    document.getElementById('gcombo').textContent = '×' + gCombo;
+    document.getElementById('gmatched').textContent = gMatched;
+    showNotif(`+${pts} pts ✓`, true);
+    gLeftSel = null;
+    if(gMatched % 6 === 0) setTimeout(() => loadGameRound(lastMode), 600);
+  } else {
+    // Wrong
+    gLeftSel.el.classList.remove('selected');
+    el.classList.add('wrong');
+    gCombo = 1;
+    document.getElementById('gcombo').textContent = '×1';
+    showNotif('✗ Wrong match', false);
+    setTimeout(() => { el.classList.remove('wrong'); gLeftSel = null; }, 700);
+  }
+}
+
+function skipRound() { if(gTimer) { loadGameRound(lastMode); gCombo = 1; document.getElementById('gcombo').textContent = '×1'; } }
+
+function endGame() {
+  document.getElementById('gplay').style.display = 'none';
+  document.getElementById('gend').style.display = 'block';
+  document.getElementById('gfinalscore').textContent = gScore;
+  if(gScore > gHighScore) {
+    gHighScore = gScore;
+    document.getElementById('ghscore').textContent = '⭐ New High Score!';
+  } else {
+    document.getElementById('ghscore').textContent = `Best: ${gHighScore}`;
+  }
+}
+
+function showGStart() {
+  if(gTimer) clearInterval(gTimer);
+  document.getElementById('gstart').style.display = 'block';
+  document.getElementById('gplay').style.display = 'none';
+  document.getElementById('gend').style.display = 'none';
+}
+</script>
+</body>
+</html>
